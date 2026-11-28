@@ -492,11 +492,15 @@ function AceCommMixin:SendCommMessage(prefix, text, distribution, target, priori
 ---@field EncounterIDsMap table
 ---@field EncounterHasHardMode table
 ---@field IndirectMap IndirectMap
+---@field ExpansionId number
 ---@field awardBossKillBonus fun(id: number, difficultyId: number)
----@field GetExpansion fun(): number, any
----@field IsClassicEra fun(): boolean
+---@field IsEra fun(): boolean
+---@field IsForever fun(): boolean
 ---@field IsSoD fun(): boolean
+---@field IsAnniversary fun(): boolean
+---@field IsChinaTitanforged fun(): boolean
+---@field IsClassic fun(): boolean
+---@field IsRetail fun(): boolean
 ---@field IsHardcore fun(): boolean
----@field IsMainline fun(): boolean
 ---@field RegisterModule fun(moduleName: string, entryPoint: table)
 ---@field RegisterExternal fun(moduleName: string, entryPoint: table)

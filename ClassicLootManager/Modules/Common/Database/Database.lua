@@ -71,12 +71,12 @@ local literalPrefixes = {
 }
 
 local function _get_prefix()
-    if CLM.IsClassicEra() or CLM.IsSoD() then
-        -- Classic Era and SoD use oldest database prefix: none
+    if CLM.IsEra() or CLM.IsSoD() then
+        -- Era and SoD use oldest database prefix: none
         return ""
     end
 
-    local expansion, _ = CLM.GetExpansion()
+    local expansion = CLM.ExpansionId
 
     -- Use dynamic prefixes based on expansion
     local prefix = literalPrefixes[expansion] or ("exp" .. tostring(expansion))
@@ -84,8 +84,32 @@ local function _get_prefix()
     return prefix .. " "
 end
 
+local _get_discriminator = nil
+if CLM.IsAnniversary() then
+    _get_discriminator = function()
+        if C_GameRules.IsGameRuleActive(Enum.GameRule.PvPRuleset) then
+            return "PvP"
+        elseif C_GameRules.IsGameRuleActive(Enum.GameRule.RPRuleset) then
+            return "RP"
+        elseif C_GameRules.IsGameRuleActive(Enum.GameRule.HardcoreRuleset) then
+            return "HC"
+        else
+            return "PvE"
+        end
+---@diagnostic disable-next-line: unreachable-code
+        return "CLM"
+    end
+else
+    _get_discriminator = GetNormalizedRealmName
+end
+
+
+local dbNameCache = nil
 local function _get_database_name(guildName)
-    return string.lower(_get_prefix() .. UnitFactionGroup("player") .. " " .. GetNormalizedRealmName() .. " " .. guildName)
+    if not dbNameCache then
+        dbNameCache = string.lower(_get_prefix() .. UnitFactionGroup("player") .. " " .. _get_discriminator() .. " " .. guildName)
+    end
+    return dbNameCache
 end
 
 function DB:ForceFallback()
