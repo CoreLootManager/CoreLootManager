@@ -1,8 +1,9 @@
 local _, CLM = ...
 ---@cast CLM CLMNamespace
 
+if CLM.IsForever() then return end
 if CLM.IsSoD() then return end
-if CLM.IsClassicEra() then return end
+if CLM.IsEra() then return end
 
 local EJ_GetInstanceInfo = EJ_GetInstanceInfo or (function() return nil end)
 

@@ -120,6 +120,10 @@ end
 ---@return boolean?
 function Comms:Send(prefix, message, distribution, target, priority)
     -- LOG:Trace("Comms:Send()") -- SPAM
+    if UTILS.InChatMessagingLockdown() then
+        LOG:Debug("Comms:Send(): InChatMessagingLockdown")
+        return false
+    end
     if not self.enabled then
         LOG:Debug("Comms:Send(): Disabled")
         return false

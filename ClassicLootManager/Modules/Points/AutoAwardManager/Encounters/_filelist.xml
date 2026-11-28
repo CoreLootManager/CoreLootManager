@@ -10,4 +10,5 @@
 	<Script file="EncounterIDs_11_TWW.lua"/>
 	<Script file="EncounterIDs_12_Midnight.lua"/>
 	<Script file="EncounterIDs_S_SoD.lua"/>
+	<Script file="EncounterIDs_F_Forever.lua"/>
 </Ui>

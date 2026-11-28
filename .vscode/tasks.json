@@ -103,9 +103,10 @@
         {
             "id": "WOW_TARGET",
             "description": "WoW target",
-            "default": "_retail_",
+            "default": "_forever_",
             "type": "pickString",
             "options": [
+                "_forever_",
                 "_retail_",
                 "_ptr_",
                 "_classic_ptr_",
