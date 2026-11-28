@@ -34,6 +34,10 @@ local function restoreReceiveCallback()
 end
 
 local function createLedger(self, database)
+    local batchSize = 500
+    if CLM.IsHardcore() then
+        batchSize = 100
+    end
     local ledger = LedgerLib.createLedger(
         database,
         (function(data, distribution, target, callbackFn, callbackArg)
@@ -46,7 +50,7 @@ local function createLedger(self, database)
         (function(data, distribution, target, progressCallback)
             return CLM.MODULES.Comms:Send(CLM.COMM_CHANNEL.LEDGER.DATA, data, distribution, target, "NORMAL")
         end), -- sendLargeMessage
-        0, 100, LOG)
+        0, batchSize, LOG)
 
         ledger.addSyncStateChangedListener(function(_, status)
             self:UpdateSyncState(status)
