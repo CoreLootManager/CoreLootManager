@@ -461,13 +461,13 @@ function UTILS.ValidateIntegerGUID(iGUID)
     return true
 end
 
-local _disambiguate = nil
+local _disambiguate
 if CLM.IsForever() then
-    local function _disambiguate(name)
+    _disambiguate = function(name)
         return name
     end
 else
-    local function _disambiguate(name)
+    _disambiguate = function(name)
         if string.find(name, "-") == nil then
             name = name .. "-" .. _GetNormalizedRealmName()
         end
@@ -475,17 +475,14 @@ else
     end
 end
 
----@param name string
----@return string
-function UTILS.Disambiguate(name)
-    if string.find(name, "-") == nil then
-        name = name .. "-" .. _GetNormalizedRealmName()
-    end
-    return name
-end
-
-
 UTILS.Disambiguate = _disambiguate
+
+---@param unit string
+---@return string
+function UTILS.GetUnitName(unit)
+    local name = GetUnitName(unit, true)
+    return _disambiguate(name or "")
+end
 
 ---@param e Profile|string|number
 ---@return table|nil
@@ -508,14 +505,6 @@ function UTILS.ArePlayersCrossRealm(playerA, playerB)
 end
 
 local GetGUIDFromEntry = UTILS.GetGUIDFromEntry
-
-local Disambiguate = UTILS.Disambiguate
----@param unit string
----@return string
-function UTILS.GetUnitName(unit)
-    local name = GetUnitName(unit, true)
-    return Disambiguate(name or "")
-end
 
 do
     local playerFullName
@@ -1235,8 +1224,13 @@ function UTILS.DecodePointTypeChangeName(pointType, changeType, displayDKP)
     return points
 end
 
+local InChatMessagingLockdown = (C_ChatInfo and C_ChatInfo.InChatMessagingLockdown) or (function() return false end)
+
+UTILS.InChatMessagingLockdown = InChatMessagingLockdown
+
 local raidChannels = UTILS.Set({"RAID", "RAID_WARNING"})
 function UTILS.SendChatMessage(message, channel, _, target)
+    if InChatMessagingLockdown() then return end
     if raidChannels[channel] and not IsInRaid() then return end
     SendChatMessage("[CLM] " .. tostring(message), channel, nil, target)
 end
