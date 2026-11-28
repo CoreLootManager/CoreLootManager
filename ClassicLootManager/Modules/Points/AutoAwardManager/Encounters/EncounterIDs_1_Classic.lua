@@ -1,6 +1,7 @@
 local _, CLM = ...
 ---@cast CLM CLMNamespace
 
+if CLM.IsForever() then return end
 if CLM.IsSoD() then return end
 
 CLM.EncounterIDs[LE_EXPANSION_CLASSIC] = {

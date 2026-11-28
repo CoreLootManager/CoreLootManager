@@ -2,7 +2,7 @@ local name, CLM = ...
 
 local GuildRoster = GuildRoster or C_GuildInfo.GuildRoster
 
-local GetActiveSeason = C_Seasons and C_Seasons.GetActiveSeason or (function() return nil end)
+local GetActiveSeason = (C_Seasons and C_Seasons.GetActiveSeason) or (function() return nil end)
 
 -- Define missing expansion constants for older WoW versions
 if not LE_EXPANSION_MIDNIGHT then
@@ -11,26 +11,108 @@ end
 
 _G["CLM"] = CLM
 
+local _, _, _, interfaceVersion = GetBuildInfo()
+local season = GetActiveSeason()
 
----@return number, any
-function CLM.GetExpansion()
-    return floor(select(4, GetBuildInfo())/10000) - 1, GetActiveSeason()
+---@param value number
+---@param min number
+---@param max number
+---@return boolean
+local function _valueIsBetween(value, min, max)
+    return value >= min and value <= max
+end
+
+---@param tocMin number
+---@param tocMax number
+---@return boolean
+local function _versionIsBetween(tocMin, tocMax)
+    return _valueIsBetween(interfaceVersion, tocMin, tocMax)
 end
 
 ---@return boolean
-function CLM.IsClassicEra()
-    local expansion, season = CLM.GetExpansion()
-    return (expansion == LE_EXPANSION_CLASSIC) and ((season == nil) or (season == Enum.SeasonID.NoSeason))
+local function _isEra()
+    return _versionIsBetween(0, 16000 - 1) and ((season == nil) or (season == Enum.SeasonID.NoSeason))
+end
+
+---@return boolean
+local function _isSoD()
+    return _versionIsBetween(0, 16000 - 1) and (season == Enum.SeasonID.SeasonOfDiscovery)
+end
+
+---@return boolean
+local function _IsForever()
+    return _versionIsBetween(16000, 20000 - 1)
+end
+
+---@return boolean
+local function _IsAnniversary()
+    return _versionIsBetween(20000, 38000 - 1) or _versionIsBetween(40000, 50000 - 1)
+end
+
+---@return boolean
+local function _isChinaTitanforged()
+    return _versionIsBetween(38000, 40000 - 1)
+end
+
+---@return boolean
+local function _isClassic()
+    return _versionIsBetween(50000, 120000 - 1)
+end
+
+---@return boolean
+local function _isRetail()
+    return _versionIsBetween(120000, 1000000 - 1)
+end
+
+CLM.ExpansionId = floor(select(4, GetBuildInfo())/10000) - 1
+
+CLM.FLAVOR = {
+    Era = _isEra(),
+    Forever = _IsForever(),
+    SoD = _isSoD(),
+    Anniversary = _IsAnniversary(),
+    ChinaTitanforged = _isChinaTitanforged(),
+    Classic = _isClassic(),
+    Retail = _isRetail(),
+}
+
+---@return boolean
+function CLM.IsEra()
+    return _isEra()
+end
+
+---@return boolean
+function CLM.IsForever()
+    return _IsForever()
 end
 
 ---@return boolean
 function CLM.IsSoD()
-    local expansion, season = CLM.GetExpansion()
-    return (expansion == LE_EXPANSION_CLASSIC) and (season == Enum.SeasonID.SeasonOfDiscovery)
+    return _isSoD()
 end
 
 ---@return boolean
-function CLM.IsHardcore()
+function CLM.IsAnniversary()
+    return _IsAnniversary()
+end
+
+---@return boolean
+function CLM.IsChinaTitanforged()
+    return _isChinaTitanforged()
+end
+
+---@return boolean
+function CLM.IsClassic()
+    return _isClassic()
+end
+
+---@return boolean
+function CLM.IsRetail()
+    return _isRetail()
+end
+
+---@return boolean
+local function _IsHardcore()
     if C_GameRules and C_GameRules.IsHardcoreActive then
         return C_GameRules.IsHardcoreActive()
     end
@@ -39,9 +121,11 @@ function CLM.IsHardcore()
 end
 
 ---@return boolean
-function CLM.IsMainline()
-    return not CLM.IsClassicEra() and not CLM.IsSoD() and not CLM.IsHardcore()
+function CLM.IsHardcore()
+    return _IsHardcore()
 end
+
+
 
 CLM.CORE = LibStub("AceAddon-3.0"):NewAddon(name, "AceEvent-3.0", "AceBucket-3.0")
 
