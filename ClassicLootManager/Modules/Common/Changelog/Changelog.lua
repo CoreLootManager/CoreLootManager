@@ -3,6 +3,18 @@ local  _, CLM = ...
 ---@type table[]
 CLM.ChangelogData = {
     {
+        version = "v5.9.0",
+        data = {
+            {
+                name = "Changes",
+                data = {
+                    { header = "Forever Support", body = "Initial support for WoW Forever is now live." },
+                    { header = "Init time", body = "CLM Should now boot faster." },
+                },
+            },
+        },
+    },
+    {
         version = "v5.8.0",
         data = {
             {

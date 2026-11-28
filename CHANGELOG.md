@@ -1,3 +1,9 @@
+# Core Loot Manager v5.9.0
+## Changes
+### Forever Support
+Initial support for WoW Forever is now live.
+### Init time
+CLM Should now boot faster.
 # Core Loot Manager v5.8.0
 ## Changes
 ### Retail deprecation
