@@ -84,7 +84,7 @@ local function _get_prefix()
     return prefix .. " "
 end
 
-local _get_discriminator = nil
+local _get_discriminator
 if CLM.IsAnniversary() then
     _get_discriminator = function()
         if C_GameRules.IsGameRuleActive(Enum.GameRule.PvPRuleset) then
@@ -96,8 +96,6 @@ if CLM.IsAnniversary() then
         else
             return "PvE"
         end
----@diagnostic disable-next-line: unreachable-code
-        return "CLM"
     end
 else
     _get_discriminator = GetNormalizedRealmName
