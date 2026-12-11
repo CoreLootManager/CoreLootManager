@@ -487,9 +487,10 @@ function RaidManager:JoinRaid(raid)
     end
     local myProfile = CLM.MODULES.ProfileManager:GetMyProfile()
     if myProfile == nil then
-        error("My profile is nil")
+        LOG:Message(CLM.L["Your character has no CLM profile. Target yourself and click Add target in the Profiles tab."])
+        return
     end
-    CLM.MODULES.LedgerManager:Submit(CLM.MODELS.LEDGER.RAID.Update:new(raid:UID(), {}, {CLM.MODULES.ProfileManager:GetMyProfile()}), true)
+    CLM.MODULES.LedgerManager:Submit(CLM.MODELS.LEDGER.RAID.Update:new(raid:UID(), {}, {myProfile}), true)
 end
 
 ---@param raid Raid
