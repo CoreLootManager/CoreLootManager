@@ -8,6 +8,7 @@ local UTILS     = CLM.UTILS
 -- ------------------------------- --
 
 local CHAT_MESSAGE_CHANNEL = "RAID_WARNING"
+local missingProfileMessage = CLM.L["Your character has no CLM profile. Target yourself and click Add target in the Profiles tab."]
 
 local whoamiGUID = UTILS.whoamiGUID()
 
@@ -369,8 +370,16 @@ function RaidManager:StartRaid(raid)
         return
     end
     --[===[@non-debug@
-    if (self:GetRaid() ~= raid) or not IsInRaid() then
-        LOG:Message(CLM.L["You are not in the raid."])
+    if not CLM.MODULES.ProfileManager:GetMyProfile() then
+        LOG:Message(missingProfileMessage)
+        return
+    end
+    if not IsInRaid() then
+        LOG:Message(CLM.L["You must be in a WoW raid group to start a raid."])
+        return
+    end
+    if self:GetRaid() ~= raid then
+        LOG:Message(CLM.L["You are not in the selected CLM raid. Use Join selected raid first."])
         return
     end
     --@end-non-debug@]===]
@@ -487,7 +496,7 @@ function RaidManager:JoinRaid(raid)
     end
     local myProfile = CLM.MODULES.ProfileManager:GetMyProfile()
     if myProfile == nil then
-        LOG:Message(CLM.L["Your character has no CLM profile. Target yourself and click Add target in the Profiles tab."])
+        LOG:Message(missingProfileMessage)
         return
     end
     CLM.MODULES.LedgerManager:Submit(CLM.MODELS.LEDGER.RAID.Update:new(raid:UID(), {}, {myProfile}), true)
