@@ -292,7 +292,8 @@ local function advertiseWeekHashInhibitorCheckOrSet(listSync, week)
 end
 
 local function transmitEntry(listSync, entry, authEntry, channel, target)
-    if listSync.authorizationHandler(authEntry or entry, UnitName("player")) then
+    local sender = listSync.localSender or UnitName("player")
+    if listSync.authorizationHandler(authEntry or entry, sender) then
         local message = BulkDataMessage.create()
         message:addEntry(listSync._stateManager:createListFromEntry(entry))
         send(listSync, message, channel, target)
@@ -301,7 +302,7 @@ local function transmitEntry(listSync, entry, authEntry, channel, target)
     return false
 end
 
-function ListSync:new(stateManager, sendMessage, registerReceiveHandler, authorizationHandler, sendLargeMessage, logger)
+function ListSync:new(stateManager, sendMessage, registerReceiveHandler, authorizationHandler, sendLargeMessage, logger, localSender)
     Util.assertInstanceOf(stateManager, StateManager)
     Util.assertFunction(sendMessage, "send")
     Util.assertFunction(registerReceiveHandler, "registerReceiveHandler")
@@ -320,6 +321,7 @@ function ListSync:new(stateManager, sendMessage, registerReceiveHandler, authori
     o.send = sendMessage
     o.sendLargeMessage = sendLargeMessage or sendMessage
     o.authorizationHandler = authorizationHandler
+    o.localSender = localSender
     o.logger = logger
     o.p2pSync = {
         targets = {},
