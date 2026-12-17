@@ -50,7 +50,7 @@ local function createLedger(self, database)
         (function(data, distribution, target, progressCallback)
             return CLM.MODULES.Comms:Send(CLM.COMM_CHANNEL.LEDGER.DATA, data, distribution, target, "NORMAL")
         end), -- sendLargeMessage
-        0, batchSize, LOG, UTILS.whoami())
+        0, batchSize, LOG, CLM.IsForever() and UTILS.whoami() or nil)
 
         ledger.addSyncStateChangedListener(function(_, status)
             self:UpdateSyncState(status)
