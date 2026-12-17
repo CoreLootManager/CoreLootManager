@@ -292,7 +292,16 @@ local function GenerateAssistantOptions(self)
             confirm = (function()
                 local awardValue = tonumber(self.awardValue)
                 if not awardValue then return CLM.L["Missing award value"] end
-                local roster = CLM.MODULES.RosterManager:GetRosterByUid(self.roster)
+                local isForever = CLM.IsForever()
+                local roster
+                if isForever and self.context == CONSTANTS.ACTION_CONTEXT.RAID then
+                    local raid = CLM.MODULES.RaidManager:GetRaid()
+                    roster = raid and raid:Roster()
+                else
+                    roster = CLM.MODULES.RosterManager:GetRosterByUid(self.roster)
+                end
+                -- The award handler checks for a missing roster or raid and reports it.
+                if isForever and not roster then return false end
                 local points = UTILS.DecodePointTypeChangeName(roster:GetPointType(), self.awardType, true)
                 if self.context == CONSTANTS.ACTION_CONTEXT.RAID then
                     return string.format(CLM.L["Award %s %s to everyone in raid."], awardValue, points)
