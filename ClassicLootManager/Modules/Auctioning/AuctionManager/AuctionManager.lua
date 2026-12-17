@@ -187,7 +187,7 @@ local function PendingAuctionCallback(item)
 end
 
 -- If using custom callback, function, then it is responsible for doing refresh
-local function AddItemToAuctionList(self, item, callbackFn)
+local function AddItemToAuctionList(self, item, callbackFn, quantity)
     callbackFn = callbackFn or DefaultCallback
 
     local auctionInfo = self.currentAuction
@@ -198,27 +198,30 @@ local function AddItemToAuctionList(self, item, callbackFn)
 
     local auctionItem = auctionInfo:AddItem(item)
     if auctionItem then
+        if quantity and quantity > 1 then
+            auctionItem:SetTotal(auctionItem:GetTotal() + quantity - 1)
+        end
         auctionItem:SetNote(self.db.notes[item:GetItemID()])
     end
     callbackFn(auctionItem)
 end
 
-local function AutoAddItemInternal(self, item)
+local function AutoAddItemInternal(self, item, quantity)
     local _, _, _, _, _, _, _, _, _, _, _, classId = UTILS.GetItemInfo(item:GetItemID())
     if (item:GetItemQuality() >= GetFilledLootRarity(self))
     and not (self.db.ignoredClasses[classId])
     and not (self.db.ignoredItems[item:GetItemID()]) then
-        AddItemToAuctionList(self, item)
+        AddItemToAuctionList(self, item, nil, quantity)
     end
 end
 
-local function AutoAddItemProxy(self, item)
+local function AutoAddItemProxy(self, item, quantity)
     if not item:IsItemEmpty() then
         if item:IsItemDataCached() then
-            AutoAddItemInternal(self, item)
+            AutoAddItemInternal(self, item, quantity)
         else
             item:ContinueOnItemLoad(function()
-                AutoAddItemInternal(self, item)
+                AutoAddItemInternal(self, item, quantity)
             end)
         end
     end
@@ -314,6 +317,7 @@ local function PostLootToRaidChat()
         if not CLM.MODULES.RaidManager:IsRaidOwner(UTILS.whoami()) then return end
     end
     local targetGuid = UnitGUID("target")
+    if CLM.IsForever() and issecretvalue and issecretvalue(targetGuid) then return end
     if targetGuid then
         if alreadyPostedLoot[targetGuid] then return end
         alreadyPostedLoot[targetGuid] = true
@@ -333,14 +337,78 @@ local function PostLootToRaidChat()
     end
 end
 
+local queuedForeverLoot = {}
+
+local function ReadLootSources(...)
+    local count = select("#", ...)
+    if count == 0 or count % 2 ~= 0 then return end
+
+    local sources = {}
+    for index = 1, count, 2 do
+        local guid, quantity = select(index, ...)
+        if issecretvalue and (issecretvalue(guid) or issecretvalue(quantity)) then return end
+        if type(guid) ~= "string" or guid == "" then return end
+        if type(quantity) ~= "number" or quantity < 1 or quantity % 1 ~= 0 then return end
+        sources[guid] = (sources[guid] or 0) + quantity
+    end
+    return sources
+end
+
+local function FillForeverLootFromCorpse()
+    if not GetLootSourceInfo then return end
+    local slotCount = GetNumLootItems()
+    if issecretvalue and issecretvalue(slotCount) then return end
+
+    local lootByLink, links = {}, {}
+    for slot = 1, slotCount do
+        local link = GetLootSlotLink(slot)
+        if not (issecretvalue and issecretvalue(link)) and type(link) == "string"
+            and UTILS.GetItemIdFromLink(link) > 0 then
+            local sources = ReadLootSources(GetLootSourceInfo(slot))
+            if sources then
+                if not lootByLink[link] then
+                    lootByLink[link] = {}
+                    links[#links + 1] = link
+                end
+                local loot = lootByLink[link]
+                for guid, quantity in pairs(sources) do
+                    loot[guid] = (loot[guid] or 0) + quantity
+                end
+            end
+        end
+    end
+
+    for _, link in ipairs(links) do
+        local newQuantity = 0
+        for guid, quantity in pairs(lootByLink[link]) do
+            if not queuedForeverLoot[guid] then queuedForeverLoot[guid] = {} end
+            local queued = queuedForeverLoot[guid]
+            local previous = queued[link] or 0
+            -- A reopened corpse may show fewer remaining copies after looting.
+            if quantity > previous then
+                queued[link] = quantity
+                newQuantity = newQuantity + quantity - previous
+            end
+        end
+        if newQuantity > 0 then
+            AutoAddItemProxy(AuctionManager, Item:CreateFromItemLink(link), newQuantity)
+        end
+    end
+end
+
 local alreadyAddedLoot = {}
-local function FillLootFromCorpse()
+local function FillLootFromCorpse(fromItem)
     if not CLM.MODULES.RaidManager:IsInActiveRaid() then return end
     if not AuctionManager:IsAuctioneer() then return end
     if GetFillAuctionListFromCorpseMLOnly(AuctionManager) then
         if not CLM.MODULES.RaidManager:IsMasterLooter() then return end
     end
     if not GetFillAuctionListFromCorpse(AuctionManager) then return end
+
+    if CLM.IsForever() then
+        if not fromItem then FillForeverLootFromCorpse() end
+        return
+    end
 
     local targetGuid = UnitGUID("target")
     if targetGuid then
@@ -357,11 +425,11 @@ local function FillLootFromCorpse()
     end
 end
 
-local function HandleLootOpenedEvent()
+local function HandleLootOpenedEvent(_, _, _, fromItem)
     -- Post loot to raid chat
     PostLootToRaidChat()
     -- Fill auction
-    FillLootFromCorpse()
+    FillLootFromCorpse(fromItem)
 end
 
 -- CONFIGURATION
