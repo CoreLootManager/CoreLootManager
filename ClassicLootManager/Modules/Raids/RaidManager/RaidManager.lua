@@ -370,16 +370,21 @@ function RaidManager:StartRaid(raid)
         return
     end
     --[===[@non-debug@
-    if not CLM.MODULES.ProfileManager:GetMyProfile() then
-        LOG:Message(missingProfileMessage)
-        return
-    end
-    if not IsInRaid() then
-        LOG:Message(CLM.L["You must be in a WoW raid group to start a raid."])
-        return
-    end
-    if self:GetRaid() ~= raid then
-        LOG:Message(CLM.L["You are not in the selected CLM raid. Use Join selected raid first."])
+    if CLM.IsForever() then
+        if not CLM.MODULES.ProfileManager:GetMyProfile() then
+            LOG:Message(missingProfileMessage)
+            return
+        end
+        if not IsInRaid() then
+            LOG:Message(CLM.L["You must be in a WoW raid group to start a raid."])
+            return
+        end
+        if self:GetRaid() ~= raid then
+            LOG:Message(CLM.L["You are not in the selected CLM raid. Use Join selected raid first."])
+            return
+        end
+    elseif self:GetRaid() ~= raid or not IsInRaid() then
+        LOG:Message(CLM.L["You are not in the raid."])
         return
     end
     --@end-non-debug@]===]
@@ -496,8 +501,11 @@ function RaidManager:JoinRaid(raid)
     end
     local myProfile = CLM.MODULES.ProfileManager:GetMyProfile()
     if myProfile == nil then
-        LOG:Message(missingProfileMessage)
-        return
+        if CLM.IsForever() then
+            LOG:Message(missingProfileMessage)
+            return
+        end
+        error("My profile is nil")
     end
     CLM.MODULES.LedgerManager:Submit(CLM.MODELS.LEDGER.RAID.Update:new(raid:UID(), {}, {myProfile}), true)
 end
