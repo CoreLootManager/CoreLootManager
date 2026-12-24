@@ -1,3 +1,9 @@
+# Core Loot Manager v5.10.0
+## WoW Forever
+### Encounters Support
+Added Barrow Deeps and Hyjal Summit bosses support.
+### Entry removal
+Trusted players should now be able to remove entries. Thanks to @DevilinAus
 # Core Loot Manager v5.9.0
 ## Changes
 ### Forever Support

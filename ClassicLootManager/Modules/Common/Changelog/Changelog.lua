@@ -3,6 +3,18 @@ local  _, CLM = ...
 ---@type table[]
 CLM.ChangelogData = {
     {
+        version = "v5.10.0",
+        data = {
+            {
+                name = "WoW Forever",
+                data = {
+                    { header = "Encounters Support", body = "Added Barrow Deeps and Hyjal Summit bosses support." },
+                    { header = "Entry removal", body = "Trusted players should now be able to remove entries. Thanks to @DevilinAus" },
+                },
+            },
+        },
+    },
+    {
         version = "v5.9.0",
         data = {
             {

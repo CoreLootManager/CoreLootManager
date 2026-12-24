@@ -109,17 +109,17 @@ CLM.L["Adds selected players to the selected roster (from dropdown)."] = "将选
 CLM.L["Advance to next item after bid"] = "出價後前往下一個項目"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_History.lua:229
 CLM.L["Affected players:"] = "相关角色："
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:176
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:201
 CLM.L["Akil'zon"] = "埃基尔松"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:44
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:69
 CLM.L["Aku'mai"] = "Aku'mai"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:254
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:279
 CLM.L["Al'Akir"] = "Al'Akir"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:158
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:183
 CLM.L["Al'ar"] = "奥"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:199
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:224
 CLM.L["Algalon the Observer"] = "观察者奥尔加隆"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:238
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:263
 CLM.L["Alizabal"] = "Alizabal"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/MultiGUI.lua:665
 CLM.L["All In"] = "All In"
@@ -159,14 +159,20 @@ CLM.L["Always allow Base bids"] = "始终允许基础价格"
 CLM.L["Always allow cancel/pass"] = "始终允许取消/跳过"
 -- ClassicLootManager_Tracker/ClassicLootManager_Tracker.lua:86
 CLM.L["Always show"] = "Always show"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:259
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:284
 CLM.L["Alysrazor"] = "Alysrazor"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1056
 CLM.L["Americas"] = "美洲"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:41
+CLM.L["Amethrax"] = "Amethrax"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1005
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1038
 CLM.L["Ammo"] = "弹药"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:172
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:58
+CLM.L["Anara Chillwind"] = "Anara Chillwind"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:55
+CLM.L["Ancient of Decay"] = "Ancient of Decay"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:197
 CLM.L["Anetheron"] = "安纳塞隆"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/AuctionManager.lua:395
 CLM.L["Announce award to Guild"] = "通告分配到公会频道"
@@ -186,9 +192,9 @@ CLM.L["Anti-snipe time: %s."] = "延长时间: %s."
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:71
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Raids.lua:243
 CLM.L["Anti-snipe"] = "延长"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:106
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:131
 CLM.L["Anub'Rekhan"] = "阿努布雷坎"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:213
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:238
 CLM.L["Anub'arak"] = "阿努巴拉克"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Profiles.lua:75
 -- ClassicLootManager/Tooltips.lua:41
@@ -200,9 +206,9 @@ CLM.L["Applies all changes and exits sandbox mode"] = "應用所有更改並退�
 CLM.L["Apply changes"] = "應用更改"
 -- ClassicLootManager_Integrations/GUI.lua:148
 CLM.L["April"] = "四月"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:195
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:220
 CLM.L["Archavon the Stone Watcher"] = "岩石看守者阿尔卡冯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:175
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:200
 CLM.L["Archimonde"] = "阿克蒙德"
 -- ClassicLootManager/Modules/Loot/LootManager/AwardGUI.lua:179
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/MultiGUI.lua:334
@@ -215,26 +221,26 @@ CLM.L["Are you sure, you want to disenchant %s?"] = "您確定，您想貶低%s�
 CLM.L["Are you sure, you want to link %s as alt of %s?"] = "您確定，您想將%s鏈接為 %s 嗎？"
 -- ClassicLootManager/Modules/Profiles/ProfileManager/AltMainLinkingGUI.lua:98
 CLM.L["Are you sure, you want to unlink %s from its main?"] = "Are you sure, you want to unlink %s from its main?"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:236
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:261
 CLM.L["Argaloth"] = "Argaloth"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:249
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:274
 CLM.L["Ascendant Council"] = "Ascendant Council"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:933
 CLM.L["Ascending"] = "Ascending"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Profiles.lua:239
 CLM.L["Assistant"] = "Assistant"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:56
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:81
 CLM.L["Atal'ai Defenders"] = "Atal'ai Defenders"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:53
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:78
 CLM.L["Atal'alarion"] = "Atal'alarion"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:243
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:268
 CLM.L["Atramedes"] = "Atramedes"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:452
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:463
 CLM.L["Att. [%]"] = "出勤 [%]"
 -- ClassicLootManager/Modules/Rosters/RosterManager/RosterManager.lua:413
 CLM.L["Attendance"] = "出勤"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:138
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:163
 CLM.L["Attumen the Huntsman"] = "猎手阿图门"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:266
 CLM.L["Auction End Countdown"] = "拍卖结束倒计时"
@@ -297,7 +303,7 @@ CLM.L["Auctioning requires active raid or roster mode."] = "拍卖需要团本�
 CLM.L["Auctioning"] = "拍卖"
 -- ClassicLootManager_Integrations/GUI.lua:152
 CLM.L["August"] = "八月"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:200
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:225
 CLM.L["Auriaya"] = "欧尔莉亚"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:712
 CLM.L["Author"] = "执行者"
@@ -311,7 +317,7 @@ CLM.L["Auto-assign from corpse"] = "从尸体上自动分配"
 CLM.L["Auto-trade after award"] = "分配后自动交易"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/AuctionManager.lua:519
 CLM.L["Automatically mark auto-removed items as disenchanted"] = "自動將自動驅動的物品標記為污點"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:60
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:85
 CLM.L["Avatar of Hakkar"] = "Avatar of Hakkar"
 -- ClassicLootManager/Modules/Rosters/RosterManager/RosterManager.lua:435
 CLM.L["Average weeks"] = "平均周数"
@@ -364,11 +370,11 @@ CLM.L["Awarded %s points to all players for %s in <%s>"] = "已分配 %s 分数�
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_History.lua:183
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_History.lua:250
 CLM.L["Awarded by"] = "执行者"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:136
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:161
 CLM.L["Ayamiss the Hunter"] = "狩猎者阿亚米斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:174
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:199
 CLM.L["Azgalor"] = "阿兹加洛"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:64
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:89
 CLM.L["Azuregos"] = "Azuregos"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:984
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1017
@@ -376,27 +382,29 @@ CLM.L["Back"] = "背部"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1004
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1037
 CLM.L["Bag"] = "背包"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:260
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:285
 CLM.L["Baleroc"] = "Baleroc"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:69
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:94
 CLM.L["Balnazzar"] = "Balnazzar"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:230
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:255
 CLM.L["Baltharus the Warborn"] = "战争之子巴尔萨鲁斯"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:49
+CLM.L["Bandalar"] = "Bandalar"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_4_Cata.lua:10
 CLM.L["Baradin Hold"] = "Baradin Hold"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:38
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:63
 CLM.L["Baron Aquanis"] = "Baron Aquanis"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:83
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:108
 CLM.L["Baron Geddon"] = "迦顿男爵"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:418
 CLM.L["Base value for Static-Priced auction.\nMinimum value for Ascending and Tiered auction.\n\nSet to same value as other tier or negative to ignore."] = "静态定价拍卖的基值。\n升序和分层拍卖的最小值。\n\n设置为与其他层相同的值或负值忽略。"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1086
 CLM.L["Base"] = "Base"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:99
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:124
 CLM.L["Battleguard Sartura"] = "沙尔图拉"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:75
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:100
 CLM.L["Beastmaster"] = "Beastmaster"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:71
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:96
 CLM.L["Beatrix"] = "Beatrix"
 -- ClassicLootManager_Integrations/GUI.lua:332
 -- ClassicLootManager_Integrations/GUI.lua:339
@@ -412,7 +420,7 @@ CLM.L["Begin Year"] = "开始年份"
 CLM.L["Bench multiplier"] = "替补系数"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1079
 CLM.L["Bench"] = "替补名单"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:258
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:283
 CLM.L["Beth'tilac"] = "Beth'tilac"
 -- ClassicLootManager_Alerts/Alerts.lua:39
 CLM.L["Bid %s accepted!"] = "竞拍 %s 被接受！"
@@ -465,10 +473,11 @@ CLM.L["Blackfathom Deeps"] = "Blackfathom Deeps"
 CLM.L["Blackwing Descent"] = "Blackwing Descent"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_1_Classic.lua:32
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:95
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_F_Forever.lua:65
 CLM.L["Blackwing Lair"] = "黑翼之巢"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:218
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:243
 CLM.L["Blood Council"] = "鲜血王子议会"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:127
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:152
 CLM.L["Bloodlord Mandokir"] = "血领主曼多基尔"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:922
 CLM.L["Bonuses"] = "奖励"
@@ -484,17 +493,17 @@ CLM.L["Boss Kill Bonus"] = "BOSS击杀奖励"
 CLM.L["Boss kill award values"] = "Boss击杀分值"
 -- ClassicLootManager/Modules/Ledger/CrossGuildSyncManager/CrossGuildSyncManager.lua:22
 CLM.L["Both"] = "兩個都"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:91
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:116
 CLM.L["Broodlord Lashlayer"] = "勒什雷尔"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:183
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:208
 CLM.L["Brutallus"] = "布鲁塔卢斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:135
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:160
 CLM.L["Buru the Gorger"] = "吞咽者布鲁"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1110
 CLM.L["Button Names"] = "按钮名称"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:105
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:130
 CLM.L["C'Thun"] = "克苏恩"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:73
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:98
 CLM.L["Caldoran"] = "Caldoran"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/MultiGUI.lua:1116
 CLM.L["Can't use"] = "無法使用"
@@ -533,7 +542,7 @@ CLM.L["Changes auction timer bar width."] = "更改拍賣定時器條寬度。"
 CLM.L["Changing bid from Main-spec to Off-Spec not allowed"] = "不允许将出价从主天赋改为副天赋"
 -- ClassicLootManager/Modules/Auctioning/AuctionHistoryManager/AuctionHistoryManager.lua:72
 CLM.L["Channel for posting bids."] = "通告竞拍的频道。"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:146
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:171
 CLM.L["Chess Event"] = "国际象棋赛事"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:986
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1019
@@ -541,11 +550,13 @@ CLM.L["Chest (robes)"] = "胸部（长袍）"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:985
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1018
 CLM.L["Chest"] = "胸部"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:244
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:39
+CLM.L["Chillhowl"] = "Chillhowl"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:269
 CLM.L["Chimaeron"] = "Chimaeron"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:250
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:275
 CLM.L["Cho'gall"] = "Cho'gall"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:95
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:120
 CLM.L["Chromaggus"] = "克洛玛古斯"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:703
 CLM.L["Classic"] = "Classic"
@@ -561,7 +572,7 @@ CLM.L["Close on bid"] = "竞拍后关闭"
 CLM.L["Comma-separated (CSV) list of disenchanter names. Case insensitive. Player-RealmName."] = "逗號分隔（CSV）刪除名稱列表。 不區分大小寫。Player-RealmName"
 -- ClassicLootManager/Utils.lua:1297
 CLM.L["Common"] = "常见"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:253
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:278
 CLM.L["Conclave of Wind"] = "Conclave of Wind"
 -- ClassicLootManager_Integrations/GUI.lua:17
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Raids.lua:317
@@ -586,6 +597,8 @@ CLM.L["Core Loot Manager"] = "Core Loot Manager"
 CLM.L["Correcting error"] = "纠正错误"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:363
 CLM.L["Cosmetics"] = "化妝品"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:54
+CLM.L["Council of Thorns"] = "Council of Thorns"
 -- ClassicLootManager_Tracker/Auction.lua:9
 CLM.L["Count"] = "Count"
 -- ClassicLootManager_Integrations/GenericImport.lua:195
@@ -612,7 +625,7 @@ CLM.L["Creates new trigger to be used during RCLC award."] = "创建要在 RCLC 
 CLM.L["Cross-guild sync"] = "交叉恆定同步"
 -- ClassicLootManager/Modules/Ledger/CrossGuildSyncManager/CrossGuildSyncManager.lua:123
 CLM.L["Cross-guild synchronisation allows connecting two guild data through proxy mechanism called tunneling. Three types of connection are available: Send to, Accept from or Both. |cff00cc00Accepting data from another player will merge the two guilds databases.|r Use this functionality only if you are absolutely sure you know what you are doing."] = "跨晶體同步允許通過稱為隧道的代理機制連接兩個公會數據。 可以使用三種類型的連接：發送到，接受或兩者。 |cff00cc00accept來自另一個玩家的數據將合併兩個公會數據庫。|r僅在您絕對確定自己知道自己在做什麼時才使用此功能。"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:49
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:74
 CLM.L["Crowd Pummeler 9-60"] = "Crowd Pummeler 9-60"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:696
 CLM.L["Ctrl + Alt"] = "Ctrl + Alt"
@@ -650,7 +663,7 @@ CLM.L["Data"] = "数据"
 CLM.L["Date"] = "日期"
 -- .:indirectly
 CLM.L["Death Knight"] = "Death Knight"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:219
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:244
 CLM.L["Deathbringer Saurfang"] = "死亡使者萨鲁法尔"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:341
 CLM.L["Decay %"] = "衰减 %"
@@ -675,6 +688,8 @@ CLM.L["Default Boss Kill Bonus Value"] = "默认BOSS击杀奖励分值"
 CLM.L["Default Boss Kill Bonus value"] = "默认BOSS击杀奖励分值"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1238
 CLM.L["Default slot values"] = "默认槽位分值"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:45
+CLM.L["Del'lynar Songwood"] = "Del'lynar Songwood"
 -- .:indirectly
 CLM.L["Demon Hunter"] = "Demon Hunter"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:711
@@ -713,7 +728,7 @@ CLM.L["Do not show again"] = "不再显示"
 CLM.L["Dragon Soul"] = "Dragon Soul"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:708
 CLM.L["Dragonflight"] = "Dragonflight"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:55
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:80
 CLM.L["Dreamscythe and Weaver"] = "Dreamscythe and Weaver"
 -- .:indirectly
 CLM.L["Druid"] = "德鲁伊"
@@ -740,13 +755,17 @@ CLM.L["EPGP"] = "EPGP"
 -- ClassicLootManager_Integrations/GenericImport.lua:264
 -- ClassicLootManager_Integrations/ImportCSV.lua:160
 CLM.L["ERROR - invalid import data"] = "错误 - 无效的导入数据"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:93
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:118
 CLM.L["Ebonroc"] = "埃博诺克"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:130
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:155
 CLM.L["Edge of Madness"] = "疯狂之缘"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:48
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:53
+CLM.L["Elder Minderel"] = "Elder Minderel"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:42
+CLM.L["Elder Tangleclaw"] = "Elder Tangleclaw"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:73
 CLM.L["Electrocutioner 6000"] = "Electrocutioner 6000"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:196
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:221
 CLM.L["Emalon the Storm Watcher"] = "风暴看守者埃玛尔隆"
 -- ClassicLootManager_Integrations/Integrations.lua:121
 CLM.L["Enable Gargul integration. This will allow Gargul to take control over some aspects of CLM (starting auction from Gargul, and awarding)."] = "启用 Gargul 集成。这将允许 Gargul 控制 CLM 的某些方面（从 Gargul 开始拍卖及分配）。"
@@ -806,7 +825,7 @@ CLM.L["Enter sandbox"] = "輸入沙箱"
 CLM.L["Epic"] = "史诗"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:522
 CLM.L["Equation"] = "方程"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:185
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:210
 CLM.L["Eredar Twins"] = "艾瑞达双子"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1055
 CLM.L["Europe"] = "欧洲"
@@ -840,24 +859,24 @@ CLM.L["Extend tooltip with more specific loot information."] = "Extend tooltip w
 CLM.L["Extended tooltip"] = "Extended tooltip"
 -- ClassicLootManager/Modules/GUI/Filters.lua:107
 CLM.L["External"] = "公会外"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:214
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:239
 CLM.L["Faction Champions"] = "阵营冠军"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:38
 CLM.L["False"] = "关闭"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:100
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:125
 CLM.L["Fankriss the Unyielding"] = "顽强的范克瑞斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:155
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:180
 CLM.L["Fathom-Lord Karathress"] = "深水领主卡拉瑟雷斯"
 -- ClassicLootManager_Integrations/GUI.lua:146
 CLM.L["February"] = "二月"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:992
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1025
 CLM.L["Feet"] = "脚"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:184
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:209
 CLM.L["Felmyst"] = "菲米丝"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:220
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:245
 CLM.L["Festergut"] = "烂肠"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:54
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:79
 CLM.L["Festering Rotslime"] = "Festering Rotslime"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/AuctionManager.lua:454
 CLM.L["Fill auction list from corpse"] = "将尸体掉落添加到拍卖清单"
@@ -896,17 +915,17 @@ CLM.L["Finished raid %s"] = "已完成的团本活动 %s"
 CLM.L["Finished"] = "已完成"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_4_Cata.lua:50
 CLM.L["Firelands"] = "Firelands"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:92
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:117
 CLM.L["Firemaw"] = "费尔默"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:201
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:226
 CLM.L["Flame Leviathan"] = "烈焰巨兽"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:94
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:119
 CLM.L["Flamegor"] = "弗莱格尔"
 -- ClassicLootManager_Integrations/GUI.lua:249
 CLM.L["Format"] = "格式"
 -- ClassicLootManager/Modules/Global/GlobalSlashCommands.lua:135
 CLM.L["Found %s in guild."] = "已找到 %s 在公会中。"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:202
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:227
 CLM.L["Freya"] = "弗蕾亚"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Profiles.lua:235
 CLM.L["GM"] = "Guild Master"
@@ -927,64 +946,66 @@ CLM.L["GM"] = "Guild Master"
 -- ClassicLootManager/Tooltips.lua:126
 -- ClassicLootManager/Utils.lua:1217
 CLM.L["GP"] = "GP"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:131
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:156
 CLM.L["Gahz'ranka"] = "加兹兰卡"
 -- ClassicLootManager_Integrations/Integrations.lua:114
 -- ClassicLootManager_Integrations/Integrations.lua:120
 CLM.L["Gargul Integration"] = "Gargul集成"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:82
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:107
 CLM.L["Garr"] = "加尔"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:81
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:106
 CLM.L["Gehennas"] = "基赫纳斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:41
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:66
 CLM.L["Gelihast"] = "Gelihast"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:133
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:158
 CLM.L["General Rajaxx"] = "拉贾克斯将军"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:203
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:228
 CLM.L["General Vezax"] = "维扎克斯将军"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:231
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:256
 CLM.L["General Zarithrian"] = "萨瑞瑟里安将军"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:841
 CLM.L["General settings"] = "通用设置"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:39
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:64
 CLM.L["Ghamoo-ra"] = "Ghamoo-ra"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:57
+CLM.L["Gharalis the Abyssal"] = "Gharalis the Abyssal"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:979
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1012
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:132
 CLM.L["Global"] = "通用"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:111
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:136
 CLM.L["Gluth"] = "格拉斯"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:21
 CLM.L["Gnomeregan"] = "Gnomeregan"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:86
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:111
 CLM.L["Golemagg the Incinerator"] = "焚化者古雷曼格"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:117
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:142
 CLM.L["Gothik the Harvester"] = "收割者戈提克"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:107
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:132
 CLM.L["Grand Widow Faerlina"] = "黑女巫法琳娜"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:110
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:135
 CLM.L["Grobbulus"] = "格罗布鲁斯"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/AuctionManager.lua:481
 CLM.L["Group Loot Only"] = "仅组战利品"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:46
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:71
 CLM.L["Grubbis"] = "Grubbis"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:150
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:175
 CLM.L["Gruul the Dragonkiller"] = "屠龙者格鲁尔"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_2_TBC.lua:27
 CLM.L["Gruul's Lair"] = "格鲁尔的巢穴"
 -- ClassicLootManager/Modules/Global/GlobalGuildChangeHandler.lua:22
 CLM.L["Guild change detected. Disabling synchronisation until UI reload."] = "檢測到公會變更。 禁用同步直到UI重新加載。"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:166
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:191
 CLM.L["Gurtogg Bloodboil"] = "古尔图格·血沸"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:267
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:292
 CLM.L["Hagara the Stormbinder"] = "Hagara the Stormbinder"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:129
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:154
 CLM.L["Hakkar"] = "哈卡"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:179
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:204
 CLM.L["Halazzi"] = "哈尔拉兹"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:247
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:272
 CLM.L["Halfus Wyrmbreaker"] = "Halfus Wyrmbreaker"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:233
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:258
 CLM.L["Halion"] = "海里昂"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:989
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1022
@@ -1002,50 +1023,51 @@ CLM.L["Hash"] = "哈希"
 CLM.L["Head"] = "头部"
 -- ClassicLootManager/Modules/Profiles/ProfileManager/Profile.lua:164
 CLM.L["Healer"] = "治疗者"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:114
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:139
 CLM.L["Heigan the Unclean"] = "肮脏的希尔盖"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:998
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1031
 CLM.L["Held In Off-hand"] = "副手物品"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:31
 CLM.L["Heroic"] = "Heroic"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:180
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:205
 CLM.L["Hex Lord Malacrass"] = "妖术领主玛拉卡斯"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/MultiGUI.lua:381
 CLM.L["Hide in combat"] = "隱藏在戰鬥中"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:160
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:185
 CLM.L["High Astromancer Solarian"] = "大星术师索兰莉安"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:149
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:174
 CLM.L["High King Maulgar"] = "莫加尔大王"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:122
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:147
 CLM.L["High Priest Thekal"] = "高阶祭司塞卡尔"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:123
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:148
 CLM.L["High Priest Venoxis"] = "高阶祭司温诺希斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:124
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:149
 CLM.L["High Priestess Arlokk"] = "高阶祭司娅尔罗"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:125
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:150
 CLM.L["High Priestess Jeklik"] = "高阶祭司耶克里克"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:126
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:151
 CLM.L["High Priestess Mar'li"] = "高阶祭司玛尔里"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:162
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:187
 CLM.L["High Warlord Naj'entus"] = "高阶督军纳因图斯"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_History.lua:145
 CLM.L["History type"] = "历史记录类型"
 -- .:indirectly
 CLM.L["History"] = "历史记录"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:204
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:229
 CLM.L["Hodir"] = "霍迪尔"
 -- .:indirectly
 CLM.L["Hunter"] = "猎人"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:152
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:177
 CLM.L["Hydross the Unstable"] = "不稳定的海度斯"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_2_TBC.lua:79
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_F_Forever.lua:23
 CLM.L["Hyjal Summit"] = "海加尔峰"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_3_WotLK.lua:89
 CLM.L["Icecrown Citadel"] = "冰冠堡垒"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:222
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:247
 CLM.L["Icecrown Gunship Battle"] = "冰冠炮舰战斗"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:205
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:230
 CLM.L["Ignis the Furnace Master"] = "掌炉者伊格尼斯"
 -- ClassicLootManager/Modules/Global/GlobalSlashCommands.lua:81
 CLM.L["Ignore entry"] = "忽略条目"
@@ -1055,7 +1077,7 @@ CLM.L["Ignore unusable items"] = "忽略無法使用的項目"
 CLM.L["Ignore"] = "忽略"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/MultiGUI.lua:229
 CLM.L["Ignores unusable items. They will not be added to bidding window."] = "忽略無法使用的項目。 它們不會添加到競標窗口中。"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:170
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:195
 CLM.L["Illidan Stormrage"] = "伊利丹·怒风"
 -- ClassicLootManager_Integrations/Migration.lua:310
 -- ClassicLootManager_Integrations/Migration.lua:444
@@ -1128,7 +1150,7 @@ CLM.L["Input CSV Item value override data"] = "输入 CSV 物品分值覆盖数�
 CLM.L["Input JSON exported standings"] = "输入 JSON 导出积分榜"
 -- ClassicLootManager/Modules/Global/GlobalSlashCommands.lua:130
 CLM.L["Input name: %s"] = "输入名字: %s"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:116
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:141
 CLM.L["Instructor Razuvious"] = "教官拉苏维奥斯"
 -- ClassicLootManager_Integrations/ClassicLootManager_Integrations.lua:19
 CLM.L["Integrations"] = "集成"
@@ -1170,13 +1192,13 @@ CLM.L["Item value overrides"] = "物品分数覆盖"
 -- ClassicLootManager/Modules/Loot/LootManager/AwardGUI.lua:93
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/MultiGUI.lua:103
 CLM.L["Item"] = "物品"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:57
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:82
 CLM.L["Jammal'an and Ogom"] = "Jammal'an and Ogom"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:178
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:203
 CLM.L["Jan'alai"] = "加亚莱"
 -- ClassicLootManager_Integrations/GUI.lua:145
 CLM.L["January"] = "一月"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:128
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:153
 CLM.L["Jin'do the Hexxer"] = "妖术师金度"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:117
 CLM.L["Join our discord for more info: "] = "加入我们的Discord以获取更多信息："
@@ -1188,31 +1210,35 @@ CLM.L["Joining roster"] = "加入名冊"
 CLM.L["July"] = "七月"
 -- ClassicLootManager_Integrations/GUI.lua:150
 CLM.L["June"] = "六月"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:161
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:186
 CLM.L["Kael'thas Sunstrider"] = "凯尔萨斯·逐日者"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:182
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:207
 CLM.L["Kalecgos"] = "卡雷苟斯"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_2_TBC.lua:10
 CLM.L["Karazhan"] = "卡拉赞"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:173
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:52
+CLM.L["Kathris the Haunted"] = "Kathris the Haunted"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:198
 CLM.L["Kaz'rogal"] = "卡兹洛加"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:120
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:145
 CLM.L["Kel'Thuzad"] = "克尔苏加德"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:187
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:40
+CLM.L["Khalith the Dreadspinner"] = "Khalith the Dreadspinner"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:212
 CLM.L["Kil'jaeden"] = "基尔加丹"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:206
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:231
 CLM.L["Kologarn"] = "科隆加恩"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:197
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:222
 CLM.L["Koralon the Flame Watcher"] = "火焰看守者科拉隆"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:132
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:157
 CLM.L["Kurinnaxx"] = "库林纳克斯"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:33
 CLM.L["LFR"] = "LFR"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:223
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:248
 CLM.L["Lady Deathwhisper"] = "亡语者女士"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:40
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:65
 CLM.L["Lady Sarevess"] = "Lady Sarevess"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:157
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:182
 CLM.L["Lady Vashj"] = "瓦丝琪"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:430
 CLM.L["Large value for Tiered auction.\n\nSet to same value as other tier or negative to ignore."] = "分级拍卖的大值。\n\n设置为与其他层相同的值或忽略忽略。"
@@ -1234,9 +1260,9 @@ CLM.L["Legendary"] = "传奇"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:991
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1024
 CLM.L["Legs"] = "腿部"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:154
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:179
 CLM.L["Leotheras the Blind"] = "盲眼者莱欧瑟拉斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:74
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:99
 CLM.L["Lillian Voss"] = "Lillian Voss"
 -- ClassicLootManager/Modules/Profiles/ProfileManager/AltMainLinkingGUI.lua:73
 -- ClassicLootManager/Modules/Profiles/ProfileManager/AltMainLinkingGUI.lua:124
@@ -1248,7 +1274,7 @@ CLM.L["Linking override"] = "链接覆盖"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_History.lua:391
 -- ClassicLootManager/MinimapIcon.lua:45
 CLM.L["Loading..."] = "正在加载..."
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:115
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:140
 CLM.L["Loatheb"] = "洛欧塞布"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Profiles.lua:279
 CLM.L["Lock selected"] = "锁定中的"
@@ -1269,19 +1295,19 @@ CLM.L["Loot Rolling"] = "戰利品擲骰"
 CLM.L["Loot rarity"] = "战利品稀有度"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_History.lua:22
 CLM.L["Loot"] = "战利品"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:215
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:240
 CLM.L["Lord Jaraxxus"] = "加拉克苏斯大王"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:65
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:90
 CLM.L["Lord Kazzak"] = "Lord Kazzak"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:224
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:249
 CLM.L["Lord Marrowgar"] = "玛洛加尔领主"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:257
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:282
 CLM.L["Lord Rhyolith"] = "Lord Rhyolith"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:42
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:67
 CLM.L["Lorgus Jett"] = "Lorgus Jett"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:79
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:104
 CLM.L["Lucifron"] = "鲁西弗隆"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:186
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:211
 CLM.L["M'uru"] = "穆鲁"
 -- ClassicLootManager_Integrations/Integrations.lua:132
 -- ClassicLootManager_Integrations/Integrations.lua:137
@@ -1289,20 +1315,20 @@ CLM.L["M'uru"] = "穆鲁"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/MultiGUI.lua:580
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/BiddingManager.lua:452
 CLM.L["MS"] = "主天赋"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:271
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:296
 CLM.L["Madness of Deathwing"] = "Madness of Deathwing"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:108
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:133
 CLM.L["Maexxna"] = "迈克斯纳"
 -- .:indirectly
 CLM.L["Mage"] = "法师"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:80
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:105
 CLM.L["Magmadar"] = "玛格曼达"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:240
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:265
 CLM.L["Magmaw"] = "Magmaw"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_2_TBC.lua:35
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:151
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:176
 CLM.L["Magtheridon"] = "玛瑟里顿"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:140
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:165
 CLM.L["Maiden of Virtue"] = "贞节圣女"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:996
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1029
@@ -1312,13 +1338,13 @@ CLM.L["Main Hand"] = "主手"
 CLM.L["Main"] = "主号"
 -- ClassicLootManager/Modules/GUI/Filters.lua:108
 CLM.L["Mains"] = "主号"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:87
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:112
 CLM.L["Majordomo Executus"] = "管理者埃克索图斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:261
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:286
 CLM.L["Majordomo Staghelm"] = "Majordomo Staghelm"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:242
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:267
 CLM.L["Maloriak"] = "Maloriak"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:194
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:219
 CLM.L["Malygos"] = "玛里苟斯"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Profiles.lua:79
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:159
@@ -1329,7 +1355,7 @@ CLM.L["Manager"] = "Manager"
 CLM.L["Manual adjustment"] = "手动调整"
 -- ClassicLootManager_Integrations/GUI.lua:147
 CLM.L["March"] = "三月"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:76
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:101
 CLM.L["Mason"] = "Mason"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/AuctionManager.lua:463
 CLM.L["Master Loot Only"] = "仅Master Loot"
@@ -1343,13 +1369,13 @@ CLM.L["Maximum point cap that player can have. Set to 0 to disable."] = "角色�
 CLM.L["Maximum value for Ascending and Tiered auction.\n\nSet to same value as other tier or negative to ignore."] = "Maximum value for Ascending and Tiered auction.\n\nSet to same value as other tier or negative to ignore."
 -- ClassicLootManager_Integrations/GUI.lua:149
 CLM.L["May"] = "五月"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:50
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:75
 CLM.L["Mechanical Menagerie"] = "Mechanical Menagerie"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:426
 CLM.L["Medium value for Tiered auction.\n\nSet to same value as other tier or negative to ignore."] = "Medium value for Tiered auction.\n\nSet to same value as other tier or negative to ignore."
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1088
 CLM.L["Medium"] = "Medium"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:51
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:76
 CLM.L["Mekgineer Thermaplugg"] = "Mekgineer Thermaplugg"
 -- ClassicLootManager/MinimapIcon.lua:126
 CLM.L["Menu"] = "菜单"
@@ -1369,7 +1395,7 @@ CLM.L["Migration failure: Detected 0 teams"] = "迁移失败：检测到 0 个�
 CLM.L["Migration failure: Unable to create profiles"] = "迁移失败：无法创建角色信息"
 -- ClassicLootManager_Integrations/Migration.lua:42
 CLM.L["Migration ongoing: %s(%s)"] = "Migration ongoing: %s(%s)"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:207
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:232
 CLM.L["Mimiron"] = "米米尔隆"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:119
 CLM.L["Min bid increment"] = "最小竞拍增量"
@@ -1412,24 +1438,25 @@ CLM.L["Missing roster name. Using Raid Info"] = "缺少名册名称。使用团�
 CLM.L["Missing valid raid"] = "缺少有效的团队/团本活动"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:707
 CLM.L["Mists of Pandaria"] = "Mists of Pandaria"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:134
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:159
 CLM.L["Moam"] = "莫阿姆"
 -- ClassicLootManager/Modules/Loot/LootManager/AwardGUI.lua:250
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/AuctionManager.lua:499
 CLM.L["Modifier combination"] = "修饰符组合"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_1_Classic.lua:16
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:54
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:62
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_F_Forever.lua:49
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:87
 CLM.L["Molten Core"] = "熔火之心"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:264
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:289
 CLM.L["Morchok"] = "Morchok"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:139
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:164
 CLM.L["Moroes"] = "莫罗斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:156
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:181
 CLM.L["Morogrim Tidewalker"] = "莫洛格里·踏潮者"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:58
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:83
 CLM.L["Morphaz and Hazzas"] = "Morphaz and Hazzas"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:168
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:193
 CLM.L["Mother Shahraz"] = "莎赫拉丝主母"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:347
 CLM.L["Mounts"] = "坐騎"
@@ -1451,7 +1478,7 @@ CLM.L["Multiply auction time by the number of items to increase auction time lin
 CLM.L["Multiply time"] = "倍增時間"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:32
 CLM.L["Mythic"] = "Mythic"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:177
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:202
 CLM.L["Nalorakk"] = "纳洛拉克"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/MultiGUI.lua:764
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/MultiGUI.lua:954
@@ -1465,16 +1492,17 @@ CLM.L["Name"] = "名字"
 CLM.L["Named Buttons"] = "命名按钮"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_1_Classic.lua:61
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:131
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_F_Forever.lua:122
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_3_WotLK.lua:10
 CLM.L["Naxxramas"] = "纳克萨玛斯"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:981
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1014
 CLM.L["Neck"] = "颈部"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:96
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:121
 CLM.L["Nefarian"] = "奈法利安"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:245
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:270
 CLM.L["Nefarian's End"] = "Nefarian's End"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:145
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:170
 CLM.L["Netherspite"] = "虚空幽龙"
 -- ClassicLootManager/Modules/Common/Changelog/GUI.lua:38
 CLM.L["Never show changelog"] = "不再显示更新日志"
@@ -1492,7 +1520,7 @@ CLM.L["New version of Core Loot Manager is available. For best experience please
 CLM.L["Next item"] = "下一項"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/MultiGUI.lua:818
 CLM.L["Next"] = "下一個"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:148
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:173
 CLM.L["Nightbane"] = "夜之魇"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/AuctionManager.lua:1403
 CLM.L["No auction in progress"] = "没有进行中的拍卖"
@@ -1521,7 +1549,7 @@ CLM.L["None"] = "无"
 CLM.L["Normal Mode"] = "正常模式"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:30
 CLM.L["Normal"] = "Normal"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:216
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:241
 CLM.L["Northrend Beasts"] = "诺森德猛兽"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/AuctionManager.lua:1396
 CLM.L["Not in a roster"] = "不在名册中"
@@ -1536,7 +1564,7 @@ CLM.L["Note to be added to award. Max 25 characters. It is recommended to not in
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_History.lua:241
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:172
 CLM.L["Note"] = "备注"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:113
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:138
 CLM.L["Noth the Plaguebringer"] = "瘟疫使者诺斯"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/MultiGUI.lua:750
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/MultiGUI.lua:835
@@ -1545,6 +1573,8 @@ CLM.L["Notify that you are passing on the item."] = "通知您正在跳过该物
 CLM.L["November"] = "十一月"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:708
 CLM.L["Num"] = "#"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:60
+CLM.L["Nythus the Dreambound"] = "Nythus the Dreambound"
 -- ClassicLootManager_Integrations/Integrations.lua:147
 -- ClassicLootManager_Integrations/Integrations.lua:152
 -- ClassicLootManager_Integrations/Integrations.lua:157
@@ -1552,7 +1582,7 @@ CLM.L["Num"] = "#"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/BiddingManager.lua:453
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1179
 CLM.L["OS"] = "副天赋"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:237
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:262
 CLM.L["Occu'thar"] = "Occu'thar"
 -- ClassicLootManager_Integrations/GUI.lua:154
 CLM.L["October"] = "十月"
@@ -1563,7 +1593,9 @@ CLM.L["Off Hand"] = "副手"
 CLM.L["Off-spec bidding not allowed"] = "不允许副天赋出价"
 -- ClassicLootManager_Integrations/Migration.lua:60
 CLM.L["Officer notes"] = "軍官筆記"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:241
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:51
+CLM.L["Old Gloomlurker"] = "Old Gloomlurker"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:266
 CLM.L["Omnotron Defense System"] = "Omnotron Defense System"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:950
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Raids.lua:100
@@ -1587,10 +1619,11 @@ CLM.L["Online only"] = "仅限在线"
 CLM.L["Online"] = "在线的"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:212
 CLM.L["Only when ML/RL"] = "仅当 ML/RL"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:78
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:103
 CLM.L["Onyxia"] = "奥妮克希亚"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_1_Classic.lua:9
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:47
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_F_Forever.lua:42
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_3_WotLK.lua:107
 CLM.L["Onyxia's Lair"] = "奥妮克希亚的巢穴"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:158
@@ -1600,13 +1633,13 @@ CLM.L["Open trade"] = "公開貿易"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:903
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:910
 CLM.L["Open"] = "公开"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:141
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:166
 CLM.L["Opera Hall"] = "歌剧院"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:137
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:162
 CLM.L["Ossirian the Unscarred"] = "无疤者奥斯里安"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1377
 CLM.L["Other"] = "其他"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:104
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:129
 CLM.L["Ouro"] = "奥罗"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Raids.lua:82
 CLM.L["Overrides"] = "覆盖"
@@ -1631,7 +1664,7 @@ CLM.L["Participated"] = "参与"
 CLM.L["Pass"] = "跳过"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/AuctionManager.lua:1405
 CLM.L["Passing after bidding not allowed"] = "不允许出价后跳过"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:109
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:134
 CLM.L["Patchwerk"] = "帕奇维克"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:339
 CLM.L["Patterns"] = "模式"
@@ -1674,16 +1707,16 @@ CLM.L["Post channel"] = "发布频道"
 CLM.L["Price Tooltips"] = "价格Tooltip"
 -- .:indirectly
 CLM.L["Priest"] = "牧师"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:147
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:172
 CLM.L["Prince Malchezaar"] = "玛克扎尔王子"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:67
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:92
 CLM.L["Prince Thunderaan"] = "Prince Thunderaan"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:102
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:127
 CLM.L["Princess Huhuran"] = "哈霍兰公主"
 -- ClassicLootManager_Integrations/Integrations.lua:142
 -- ClassicLootManager_Integrations/Integrations.lua:157
 CLM.L["Prioritized"] = "优先"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:225
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:250
 CLM.L["Professor Putricide"] = "普崔塞德教授"
 -- ClassicLootManager/Modules/Profiles/ProfileManager/ProfileManager.lua:285
 CLM.L["Profile %s already exists and is used by different GUID %s (%s). "] = "角色信息 %s 已存在，被不同的GUID占用 %s (%s)。 "
@@ -1702,7 +1735,7 @@ CLM.L["Public notes"] = "公共筆記"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1094
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Raids.lua:155
 CLM.L["Put players leaving raid on bench instead of removing them. To remove them completely they will need to be removed manually from the bench."] = "让离开团队的角色加入替补名单。要完全移除他们，需要手动将他们从替补名单中移除。"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:226
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:251
 CLM.L["Queen Lana'thel"] = "鲜血女王兰娜瑟尔"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1007
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1040
@@ -1712,10 +1745,10 @@ CLM.L["Quiver"] = "箭袋"
 CLM.L["RCLC Integration"] = "RCLC 集成"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:884
 CLM.L["ROLL"] = "Roll"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:171
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:196
 CLM.L["Rage Winterchill"] = "雷基·冬寒"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:88
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:262
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:113
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:287
 CLM.L["Ragnaros"] = "拉格纳罗斯"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Raids.lua:253
 CLM.L["Raid Completion Bonus Value"] = "解散奖励分值"
@@ -1765,13 +1798,15 @@ CLM.L["Ranged"] = "远程"
 CLM.L["Ranks"] = "会阶"
 -- ClassicLootManager/Utils.lua:1299
 CLM.L["Rare"] = "稀有的"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:89
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:44
+CLM.L["Ravus and Darlissa"] = "Ravus and Darlissa"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:114
 CLM.L["Razorgore the Untamed"] = "狂野的拉佐格尔"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:208
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:233
 CLM.L["Razorscale"] = "锋鳞"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:187
 CLM.L["Reason"] = "原因"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:72
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:97
 CLM.L["Reborn Council"] = "Reborn Council"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:451
 CLM.L["Received"] = "收入"
@@ -1781,7 +1816,7 @@ CLM.L["Regular"] = "常规"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1008
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1041
 CLM.L["Relic"] = "Relic"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:167
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:192
 CLM.L["Reliquary of Souls"] = "灵魂之匣"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/MultiGUI.lua:278
 CLM.L["Remove all items from auction list. Populates new one if there are any pending."] = "从拍卖列表中删除所有项目。如果有任何待处理，将添加到列表。"
@@ -1868,7 +1903,7 @@ CLM.L["Roster"] = "名册"
 -- ClassicLootManager/Modules/Common/ConfigManager/ConfigManager.lua:154
 -- ClassicLootManager/Modules/Common/ConfigManager/ConfigManager.lua:158
 CLM.L["Rosters"] = "名册"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:227
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:252
 CLM.L["Rotface"] = "腐面"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1133
 CLM.L["Round PR to selected number of decimals"] = "PR 四舍五入到选定的小数位数"
@@ -1879,6 +1914,7 @@ CLM.L["Round to"] = "四舍五入到"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:866
 CLM.L["Rounding"] = "四舍五入"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_1_Classic.lua:98
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_F_Forever.lua:95
 CLM.L["Ruins of Ahn'Qiraj"] = "安其拉废墟"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:885
 CLM.L["SK"] = "SK"
@@ -1889,11 +1925,11 @@ CLM.L["Same zone only"] = "仅限同一区域"
 CLM.L["Sandbox mode"] = "沙盒模式"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:680
 CLM.L["Sandbox"] = "沙箱"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:119
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:144
 CLM.L["Sapphiron"] = "萨菲隆"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:190
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:215
 CLM.L["Sartharion"] = "萨塔里奥"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:232
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:257
 CLM.L["Saviana Ragefire"] = "塞维娅娜·怒火"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:152
 CLM.L["Scarlet Enclave"] = "Scarlet Enclave"
@@ -1957,19 +1993,19 @@ CLM.L["Set Profiles standings in Rosters"] = "在名册中设置角色信息"
 CLM.L["Set points for %s players for team to %s"] = "Set points for %s players for team to %s"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Raids.lua:192
 CLM.L["Set raid name"] = "设置团本活动名称"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:164
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:189
 CLM.L["Shade of Akama"] = "阿卡玛之影"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:144
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:169
 CLM.L["Shade of Aran"] = "埃兰之影"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:59
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:84
 CLM.L["Shade of Eranikus"] = "Shade of Eranikus"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:191
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:216
 CLM.L["Shadron"] = "沙德隆"
 -- .:indirectly
 CLM.L["Shaman"] = "萨满"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:256
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:281
 CLM.L["Shannox"] = "Shannox"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:84
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:109
 CLM.L["Shazzrah"] = "沙斯拉尔"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1000
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1033
@@ -1992,11 +2028,11 @@ CLM.L["Shoulder"] = "肩部"
 CLM.L["Show Award window"] = "展示奖励窗口"
 -- ClassicLootManager_Tracker/ClassicLootManager_Tracker.lua:87
 CLM.L["Show tooltip info even outside of CLM raid."] = "Show tooltip info even outside of CLM raid."
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:98
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:123
 CLM.L["Silithid Royalty"] = "吉祥三宝"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:228
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:253
 CLM.L["Sindragosa"] = "辛达苟萨"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:251
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:276
 CLM.L["Sinestra"] = "Sinestra"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:932
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:938
@@ -2011,11 +2047,13 @@ CLM.L["Slot multipliers"] = "槽位系数"
 CLM.L["Small value for Tiered auction.\n\nSet to same value as other tier or negative to ignore."] = "Small value for Tiered auction.\n\nSet to same value as other tier or negative to ignore."
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1087
 CLM.L["Small"] = "Small"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:70
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:95
 CLM.L["Solistrasza"] = "Solistrasza"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:46
+CLM.L["Sonya Darkhallow"] = "Sonya Darkhallow"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:450
 CLM.L["Spent"] = "支出"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:270
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:295
 CLM.L["Spine of Deathwing"] = "Spine of Deathwing"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:331
 CLM.L["Stacking"] = "堆疊"
@@ -2057,7 +2095,7 @@ CLM.L["Store finished auction bids information."] = "保存完成的拍卖信息
 -- ClassicLootManager_Integrations/GenericImport.lua:256
 -- ClassicLootManager_Integrations/ImportCSV.lua:125
 CLM.L["Success"] = "成功"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:85
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:110
 CLM.L["Sulfuron Harbinger"] = "萨弗隆先驱者"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:33
 CLM.L["Sunken Temple"] = "Sunken Temple"
@@ -2065,8 +2103,10 @@ CLM.L["Sunken Temple"] = "Sunken Temple"
 CLM.L["Sunwell Plateau"] = "太阳井高地"
 -- ClassicLootManager/Modules/Common/Changelog/GUI.lua:85
 CLM.L["Suppresses changelog display until new version is released"] = "禁止显示更新日志，直到发布新版本"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:163
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:188
 CLM.L["Supremus"] = "苏普雷姆斯"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:56
+CLM.L["Sylvestris Dusksong"] = "Sylvestris Dusksong"
 -- ClassicLootManager/MinimapIcon.lua:53
 CLM.L["Sync ongoing"] = "同步进行中"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:987
@@ -2081,46 +2121,51 @@ CLM.L["Tax"] = "税"
 CLM.L["Tempest Keep"] = "风暴要塞"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_1_Classic.lua:46
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:116
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_F_Forever.lua:107
 CLM.L["Temple of Ahn'Qiraj"] = "安其拉神殿"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:192
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:217
 CLM.L["Tenebron"] = "塔尼布隆"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:143
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:168
 CLM.L["Terestian Illhoof"] = "特雷斯坦·邪蹄"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:165
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:190
 CLM.L["Teron Gorefiend"] = "塔隆·血魔"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:112
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:137
 CLM.L["Thaddius"] = "塔迪乌斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:209
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:234
 CLM.L["The Assembly of Iron"] = "钢铁议会"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_F_Forever.lua:8
+CLM.L["The Barrow Deeps"] = "The Barrow Deeps"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_4_Cata.lua:31
 CLM.L["The Bastion of Twilight"] = "The Bastion of Twilight"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:704
 CLM.L["The Burning Crusade"] = "The Burning Crusade"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:109
 CLM.L["The Crystal Vale"] = "The Crystal Vale"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:142
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:167
 CLM.L["The Curator"] = "馆长"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_3_WotLK.lua:41
 CLM.L["The Eye of Eternity"] = "永恒之眼"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:118
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:143
 CLM.L["The Four Horsemen"] = "天启四骑士"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:169
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:194
 CLM.L["The Illidari Council"] = "伊利达雷议会"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:229
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:254
 CLM.L["The Lich King"] = "巫妖王"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:153
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:178
 CLM.L["The Lurker Below"] = "鱼斯拉"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_3_WotLK.lua:31
 CLM.L["The Obsidian Sanctum"] = "黑曜石圣殿"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:97
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:122
 CLM.L["The Prophet Skeram"] = "预言者斯克拉姆"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_3_WotLK.lua:114
 CLM.L["The Ruby Sanctum"] = "红玉圣殿"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:709
 CLM.L["The War Within"] = "The War Within"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:248
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:61
+CLM.L["The Wild King"] = "The Wild King"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:273
 CLM.L["Theralion and Valiona"] = "Theralion and Valiona"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:210
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:235
 CLM.L["Thorim"] = "托里姆"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_4_Cata.lua:42
 CLM.L["Throne of the Four Winds"] = "Throne of the Four Winds"
@@ -2142,6 +2187,8 @@ CLM.L["Time in seconds by which auction will be extended if bid is received duri
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1228
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:709
 CLM.L["Time"] = "时间"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:50
+CLM.L["Time-Lost Battalion"] = "Time-Lost Battalion"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:797
 CLM.L["Timetravel"] = "开启时间旅行模式"
 -- ClassicLootManager/Modules/Auctioning/AuctionHistoryManager/GUI.lua:333
@@ -2202,7 +2249,7 @@ CLM.L["Toggles loot announcement to raid"] = "开关战利品通告到团队频�
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:355
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:368
 CLM.L["Too much data to display"] = "数据过多，无法显示"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:198
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:223
 CLM.L["Toravon the Ice Watcher"] = "寒冰看守者图拉旺"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:515
 CLM.L["Total blocked"] = "共被阻止"
@@ -2214,6 +2261,8 @@ CLM.L["Total received"] = "共获得"
 CLM.L["Total spent"] = "总花费"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:355
 CLM.L["Toys"] = "玩具"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:59
+CLM.L["Tracker Stillwind"] = "Tracker Stillwind"
 -- ClassicLootManager_Tracker/ClassicLootManager_Tracker.lua:122
 CLM.L["Tracker"] = "Tracker"
 -- ClassicLootManager/Modules/Auctioning/AutoAssign/GUI.lua:203
@@ -2226,9 +2275,9 @@ CLM.L["Trial of the Crusader"] = "十字军的试炼"
 CLM.L["Trinket"] = "饰品"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:38
 CLM.L["True"] = "开启"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:43
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:68
 CLM.L["Twilight Lord Kelris"] = "Twilight Lord Kelris"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:103
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:128
 CLM.L["Twin Emperors"] = "双子皇帝"
 -- ClassicLootManager/Modules/Profiles/ProfileManager/ProfileManager.lua:275
 CLM.L["Two different profiles exist for target GUID %s (%s:%s) and name %s (%s:%s). Verify and clean up profiles before updating."] = "两个不同的角色信息存在对目标 GUID %s (%s:%s) 和名字 %s (%s:%s).。请在更新之前验证并清理角色信息。"
@@ -2244,8 +2293,10 @@ CLM.L["Type"] = "类型"
 CLM.L["UI Scale"] = "用户界面缩放"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_3_WotLK.lua:58
 CLM.L["Ulduar"] = "奥杜尔"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:268
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:293
 CLM.L["Ultraxion"] = "Ultraxion"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:47
+CLM.L["Umbrinoth"] = "Umbrinoth"
 -- ClassicLootManager_Integrations/Migration.lua:76
 CLM.L["Unable to execute migration. Entries already exist."] = "无法执行迁移。条目已经存在。"
 -- ClassicLootManager/Modules/Rosters/RosterManager/ItemValueCalculator.lua:195
@@ -2278,11 +2329,11 @@ CLM.L["UpdatePoints(): Empty targets list"] = "UpdatePoints()：空目标列表"
 CLM.L["Updated raid <%s> %s joined, %s left, %s benched, %s removed"] = "已更新团本活动 <%s> %s 已加入, %s 已离开, %s 已替补, %s 已移除"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1282
 CLM.L["Use named buttons"] = "使用命名按钮"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:90
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:115
 CLM.L["Vaelastrasz the Corrupt"] = "堕落的瓦拉斯塔兹"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:217
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:242
 CLM.L["Val'kyr Twins"] = "瓦格里双子"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:221
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:246
 CLM.L["Valithria Dreamwalker"] = "踏梦者瓦莉瑟瑞娅"
 -- ClassicLootManager/Modules/Auctioning/AuctionManager/MultiGUI.lua:307
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_History.lua:270
@@ -2295,24 +2346,24 @@ CLM.L["Verbose"] = "详情显示"
 CLM.L["Version check in guild"] = "在公会中进行版本检查"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Profiles.lua:190
 CLM.L["Version"] = "版本"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:193
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:218
 CLM.L["Vesperon"] = "维斯匹隆"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:905
 CLM.L["Vickrey"] = "Vickrey"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:101
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:126
 CLM.L["Viscidus"] = "维希度斯"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:47
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:72
 CLM.L["Viscous Fallout"] = "Viscous Fallout"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:159
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:184
 CLM.L["Void Reaver"] = "空灵机甲"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:990
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1023
 CLM.L["Waist"] = "腰部"
 -- .:indirectly
 CLM.L["Warlock"] = "术士"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:265
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:290
 CLM.L["Warlord Zon'ozz"] = "Warlord Zon'ozz"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:269
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:294
 CLM.L["Warmaster Blackhorn"] = "Warmaster Blackhorn"
 -- .:indirectly
 CLM.L["Warrior"] = "战士"
@@ -2326,6 +2377,8 @@ CLM.L["Weekly gains"] = "本周收益"
 CLM.L["Weekly reset timezone"] = "每周重置时区"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:113
 CLM.L["Weekly reset"] = "每周重置"
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:43
+CLM.L["Well of Sorrow"] = "Well of Sorrow"
 -- ClassicLootManager/Modules/Global/GlobalConfigs.lua:213
 CLM.L["When enabled, this will make loot announcement display only if you're Master Looter or Raid Leader (if there is no Master Looter)."] = "启用后，只有当您是 Master Looter 或 Raid Leader（如果没有 Master Looter）时，才会显示战利品通告。"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1283
@@ -2351,13 +2404,13 @@ CLM.L["Wrath of the Lich King"] = "Wrath of the Lich King"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:988
 -- ClassicLootManager/Modules/Rosters/RosterManager/Roster.lua:1021
 CLM.L["Wrist"] = "手腕"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:211
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:236
 CLM.L["XT-002 Deconstructor"] = "XT-002拆解者"
 -- ClassicLootManager/Utils.lua:731
 CLM.L["Yes"] = "是的"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:212
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:237
 CLM.L["Yogg-Saron"] = "尤格萨隆"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:266
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:291
 CLM.L["Yor'sahj the Unsleeping"] = "Yor'sahj the Unsleeping"
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:341
 CLM.L["You are already in an active raid. Leave or finish it before creating new one."] = "你已经在一个正在进行的团本活动中。在创建新的之前离开或完成它。"
@@ -2424,8 +2477,9 @@ CLM.L["Zero-Sum"] = "Zero-Sum"
 CLM.L["Zul'Aman"] = "祖阿曼"
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_1_Classic.lua:82
 -- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_S_SoD.lua:79
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs_F_Forever.lua:79
 CLM.L["Zul'Gurub"] = "祖尔格拉布"
--- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:181
+-- ClassicLootManager/Modules/Points/AutoAwardManager/Encounters/EncounterIDs___Base.lua:206
 CLM.L["Zul'jin"] = "祖尔金"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:219
 CLM.L["[All Roster Configs]: "] = "[所有名册配置]："
