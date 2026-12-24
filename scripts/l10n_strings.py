@@ -25,13 +25,13 @@ locale_to_google = {
     'zhTW': 'zh-TW',
 }
 
-locale_to_baidu = {
+locale_to_bing = {
     'deDE': 'de',
-    'frFR': 'fra',
+    'frFR': 'fr',
     'ruRU': 'ru',
-    'esES': 'spa',
-    'zhCN': 'zh',
-    'zhTW': 'zh',
+    'esES': 'es',
+    'zhCN': 'zh-Hans',
+    'zhTW': 'zh-Hant',
 }
 
 class L10nStorage:
@@ -221,7 +221,11 @@ def translate_missing(missing, storage:L10nStorage, locale, total_missing, total
             if dry_run:
                 _print("translate [{1}]: [{0}]".format(sanitized_sentence, locale_to_google[locale]))
             else:
-                translation = ts.translate_text(query_text=sanitized_sentence, translator='google', from_language='en', to_language=locale_to_google[locale])
+                try:
+                    translation = ts.translate_text(query_text=sanitized_sentence, translator='google', from_language='en', to_language=locale_to_google[locale])
+                except IndexError:
+                    _print("Warning: Google returned an unsupported response for {}; retrying with Bing.".format(locale))
+                    translation = ts.translate_text(query_text=sanitized_sentence, translator='bing', from_language='en', to_language=locale_to_bing[locale])
                 storage.translate(locale, sentence, translation, False)
                 total_done += 1
                 percent = math.floor(100*(total_done/total_missing))

@@ -2377,7 +2377,7 @@ CLM.L["You are not allowed to join raid."] = "No tienes permitido unirte a la ra
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:442
 CLM.L["You are not allowed to start raid."] = "No se le permite iniciar la raid."
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:382
---CLM.L["You are not in the selected CLM raid. Use Join selected raid first."] = ""
+CLM.L["You are not in the selected CLM raid. Use Join selected raid first."] = "No estás en la incursión CLM seleccionada. Primero usa Unirse a la incursión seleccionada."
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:721
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:730
 CLM.L["You can %s max %d players from standby at the same time to a %s raid."] = "Puedes %s como máximo %d jugadores desde el modo de espera al mismo tiempo a una raid de %s."
@@ -2402,13 +2402,13 @@ CLM.L["You can only start a freshly created raid."] = "Solo puedes iniciar una r
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:764
 CLM.L["You can remove max %d players from roster at the same time."] = "Puede eliminar un máximo de %d jugadores del la roster al mismo tiempo."
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:378
---CLM.L["You must be in a WoW raid group to start a raid."] = ""
+CLM.L["You must be in a WoW raid group to start a raid."] = "Debes estar en un grupo de incursión de WoW para comenzar una incursión."
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/BiddingManager.lua:368
 CLM.L["Your bid (%s) was denied: |cffcc0000%s|r"] = "Su oferta (%s) fue denegada: |cffcc0000%s|r"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/BiddingManager.lua:348
 CLM.L["Your bid (%s) was |cff00cc00accepted|r"] = "Su oferta (%s) fue |cff00cc00aceptada|r"
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:11
---CLM.L["Your character has no CLM profile. Target yourself and click Add target in the Profiles tab."] = ""
+CLM.L["Your character has no CLM profile. Target yourself and click Add target in the Profiles tab."] = "Tu personaje no tiene un perfil CLM. Selecciónate a ti mismo y haz clic en Agregar objetivo en la pestaña Perfiles."
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:65
 CLM.L["Zero-Sum Bank Inflation"] = "Inflación bancaria de suma cero"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1352

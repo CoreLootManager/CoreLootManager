@@ -2377,7 +2377,7 @@ CLM.L["You are not allowed to join raid."] = "您没有权限加入团本活动�
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:442
 CLM.L["You are not allowed to start raid."] = "您没有权限开始团本活动。"
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:382
---CLM.L["You are not in the selected CLM raid. Use Join selected raid first."] = ""
+CLM.L["You are not in the selected CLM raid. Use Join selected raid first."] = "你不在选定的CLM突袭中。请先使用加入选定的突袭。"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:721
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:730
 CLM.L["You can %s max %d players from standby at the same time to a %s raid."] = "您最多可以同时%s %d 名角色从替补名单到 %s 团本活动。"
@@ -2402,13 +2402,13 @@ CLM.L["You can only start a freshly created raid."] = "您只能开始新创建�
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:764
 CLM.L["You can remove max %d players from roster at the same time."] = "您最多可以从名册中同时移除 %d 名角色。"
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:378
---CLM.L["You must be in a WoW raid group to start a raid."] = ""
+CLM.L["You must be in a WoW raid group to start a raid."] = "你必须在一个魔兽世界团队副本小队中才能开始副本。"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/BiddingManager.lua:368
 CLM.L["Your bid (%s) was denied: |cffcc0000%s|r"] = "你的竞拍 (%s) 被拒绝: |cffcc0000%s|r"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/BiddingManager.lua:348
 CLM.L["Your bid (%s) was |cff00cc00accepted|r"] = "你的竞拍 (%s) |cff00cc00成功|r"
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:11
---CLM.L["Your character has no CLM profile. Target yourself and click Add target in the Profiles tab."] = ""
+CLM.L["Your character has no CLM profile. Target yourself and click Add target in the Profiles tab."] = "你的角色没有 CLM 配置文件。选择自己并在“配置文件”标签中点击“添加目标”。"
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:65
 CLM.L["Zero-Sum Bank Inflation"] = "Zero-Sum Bank Inflation"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1352

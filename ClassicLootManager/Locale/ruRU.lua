@@ -2377,7 +2377,7 @@ CLM.L["You are not allowed to join raid."] = "Вам запрещено прис
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:442
 CLM.L["You are not allowed to start raid."] = "Вам запрещено начинать рейды."
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:382
---CLM.L["You are not in the selected CLM raid. Use Join selected raid first."] = ""
+CLM.L["You are not in the selected CLM raid. Use Join selected raid first."] = "Вы не участвуете в выбранном рейде CLM. Сначала используйте «Присоединиться к выбранному рейду»."
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:721
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:730
 CLM.L["You can %s max %d players from standby at the same time to a %s raid."] = "Вы можете %s макс %d игроков с замены за раз из %s рейда."
@@ -2402,13 +2402,13 @@ CLM.L["You can only start a freshly created raid."] = "Вы можете зап�
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Standings.lua:764
 CLM.L["You can remove max %d players from roster at the same time."] = "Вы можете удалить макс %d игроков из состава за раз."
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:378
---CLM.L["You must be in a WoW raid group to start a raid."] = ""
+CLM.L["You must be in a WoW raid group to start a raid."] = "Вы должны быть в рейд-группе WoW, чтобы начать рейд."
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/BiddingManager.lua:368
 CLM.L["Your bid (%s) was denied: |cffcc0000%s|r"] = "Ваша ставка (%s) была отклонена: |cffcc0000%s|r"
 -- ClassicLootManager/Modules/Auctioning/BiddingManager/BiddingManager.lua:348
 CLM.L["Your bid (%s) was |cff00cc00accepted|r"] = "Ваша ставка (%s) была |cff00cc00принята|r"
 -- ClassicLootManager/Modules/Raids/RaidManager/RaidManager.lua:11
---CLM.L["Your character has no CLM profile. Target yourself and click Add target in the Profiles tab."] = ""
+CLM.L["Your character has no CLM profile. Target yourself and click Add target in the Profiles tab."] = "У вашего персонажа нет профиля CLM. Выберите себя и нажмите «Добавить цель» на вкладке «Профили»."
 -- ClassicLootManager/Modules/GUI/UnifiedGUI_Audit.lua:65
 CLM.L["Zero-Sum Bank Inflation"] = "Инфляция при нулевой сумме"
 -- ClassicLootManager/Modules/Rosters/RosterManager/Options.lua:1352
