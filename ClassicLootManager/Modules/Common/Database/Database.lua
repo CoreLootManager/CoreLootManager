@@ -85,7 +85,7 @@ local function _get_prefix()
 end
 
 local _get_discriminator
-if CLM.IsAnniversary() then
+if CLM.IsForever() then
     _get_discriminator = function()
         if C_GameRules.IsGameRuleActive(Enum.GameRule.PvPRuleset) then
             return "PvP"

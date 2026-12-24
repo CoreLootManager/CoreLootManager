@@ -3,7 +3,9 @@
 ### Encounters Support
 Added Barrow Deeps and Hyjal Summit bosses support.
 ### Entry removal
-Trusted players should now be able to remove entries. Thanks to @DevilinAus
+Trusted players should now be able to remove entries. Thanks to @DevilinAus.
+### Database persistence
+Database will now persist across characters on same ruleset as intended.
 # Core Loot Manager v5.9.0
 ## Changes
 ### Forever Support

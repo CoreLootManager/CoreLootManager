@@ -9,7 +9,8 @@ CLM.ChangelogData = {
                 name = "WoW Forever",
                 data = {
                     { header = "Encounters Support", body = "Added Barrow Deeps and Hyjal Summit bosses support." },
-                    { header = "Entry removal", body = "Trusted players should now be able to remove entries. Thanks to @DevilinAus" },
+                    { header = "Entry removal", body = "Trusted players should now be able to remove entries. Thanks to @DevilinAus." },
+                    { header = "Database persistence", body = "Database will now persist across characters on same ruleset as intended." },
                 },
             },
         },
