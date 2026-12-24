@@ -34,6 +34,31 @@ CLM.DifficultyIDsMap = {
 }
 
 CLM.EncounterIDsMap = {
+    -- Forever
+    -- Barrows Deep
+    [3491] = CLM.L["Chillhowl"],
+    [3489] = CLM.L["Khalith the Dreadspinner"],
+    [3484] = CLM.L["Amethrax"],
+    [3486] = CLM.L["Elder Tangleclaw"],
+	[3483] = CLM.L["Well of Sorrow"],
+    [3485] = CLM.L["Ravus and Darlissa"],
+    [3487] = CLM.L["Del'lynar Songwood"],
+    [3490] = CLM.L["Sonya Darkhallow"],
+	[3488] = CLM.L["Umbrinoth"],
+    -- Hyjal Summit
+    [3337] = CLM.L["Bandalar"],
+    [3339] = CLM.L["Time-Lost Battalion"],
+    [3338] = CLM.L["Old Gloomlurker"],
+    [3346] = CLM.L["Kathris the Haunted"],
+    [3342] = CLM.L["Elder Minderel"],
+    [3347] = CLM.L["Council of Thorns"],
+    [3344] = CLM.L["Ancient of Decay"],
+    [3340] = CLM.L["Sylvestris Dusksong"],
+    [3345] = CLM.L["Gharalis the Abyssal"],
+    [3341] = CLM.L["Anara Chillwind"],
+    [3343] = CLM.L["Tracker Stillwind"],
+    [3348] = CLM.L["Nythus the Dreambound"],
+    [3349] = CLM.L["The Wild King"],
     -- Season of Discovery
     [2694] = CLM.L["Baron Aquanis"],
     [2697] = CLM.L["Ghamoo-ra"],
