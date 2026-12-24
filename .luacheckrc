@@ -148,6 +148,8 @@ globals = {
 	"GetNumLootItems",
 	"GetLootSlotInfo",
 	"GetLootSlotLink",
+	"GetLootSourceInfo",
+	"issecretvalue",
 	"BIND_TRADE_TIME_REMAINING",
 	"ITEM_SOULBOUND",
 	"CreateFrame",
