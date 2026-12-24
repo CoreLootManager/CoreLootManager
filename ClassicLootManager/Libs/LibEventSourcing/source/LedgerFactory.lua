@@ -18,6 +18,7 @@ Params
   sendLargeMessage: function(tableData, distribution, target, progressCallback): void -- function the sync will use to send large messages
   authorizationHandler: function(entry, sender): bool -- Authorization handler, called before sending outgoing entries and before
   committing incoming entries
+  localSender: string? -- Name used to authorize local entries for transmission
 
   registerReceiveHandler: function(receiveCallback: function(message, distribution, sender)): void
 
@@ -32,7 +33,7 @@ Notes
 ]]--
 local stateManagers = LibEventSourcing.stateManagers
 LedgerFactory.createLedger = function(table, send, registerReceiveHandler, authorizationHandler, sendLargeMessage,
-    updateInterval, batchSize, logger)
+    updateInterval, batchSize, logger, localSender)
     Util.assertTable(table, 'table')
     Util.assertFunction(send, 'send')
     Util.assertFunction(registerReceiveHandler, 'registerReceiveHandler')
@@ -49,7 +50,7 @@ LedgerFactory.createLedger = function(table, send, registerReceiveHandler, autho
 
     local sortedList = LogEntry.sortedList(table)
     local stateManager = StateManager:new(sortedList, logger)
-    local listSync = ListSync:new(stateManager, send, registerReceiveHandler, authorizationHandler, sendLargeMessage, logger)
+    local listSync = ListSync:new(stateManager, send, registerReceiveHandler, authorizationHandler, sendLargeMessage, logger, localSender)
 
     stateManager:setUpdateInterval(updateInterval or 500)
     stateManager:setBatchSize(batchSize or 50)
