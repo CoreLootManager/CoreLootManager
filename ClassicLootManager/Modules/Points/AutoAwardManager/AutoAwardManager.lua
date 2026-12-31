@@ -12,6 +12,16 @@ local HYDROSS_NPC_ID = 21216
 
 local RAID_AWARD_LEDGER_CLASS = "DR"
 
+local foreverEncounterEndInstances = {
+    [2981] = true, -- Hyjal Summit
+    [3052] = true, -- The Barrow Deeps
+}
+
+local foreverDifficultyIDs = {
+    [242] = CLM.DifficultyID.P20,
+    [243] = CLM.DifficultyID.P10,
+}
+
 local multiWoWDifficultyIDs = {
     [0]   = CLM.DifficultyID.OPEN_WORLD,    -- World Bosses
     [3]   = CLM.DifficultyID.P10,           -- 10 man
@@ -87,8 +97,24 @@ local bossKillEncounterWorkaround = {
     [887] = 1150,
 }
 
+local function isSecret(value)
+    return issecretvalue and issecretvalue(value)
+end
+
+local function isEncounterID(id)
+    return not isSecret(id) and type(id) == "number" and id > 0 and id % 1 == 0
+end
+
 local function normalizeDifficultyId(difficultyId)
-    return multiWoWDifficultyIDs[difficultyId] or -1
+    if isSecret(difficultyId) or type(difficultyId) ~= "number" then return -1 end
+    return (CLM.IsForever() and foreverDifficultyIDs[difficultyId]) or multiWoWDifficultyIDs[difficultyId] or -1
+end
+
+local function usesForeverEncounterEnd()
+    if not CLM.IsForever() then return false end
+    local _, instanceType, _, _, _, _, _, instanceID = GetInstanceInfo()
+    return not isSecret(instanceType) and instanceType == "raid"
+        and not isSecret(instanceID) and foreverEncounterEndInstances[instanceID] == true
 end
 
 local function awardBonusValue(id, value)
@@ -122,59 +148,60 @@ StaticPopupDialogs[POPUP] = {
     selectCallbackByIndex = true
 }
 
-local function awardBossKillBonus(id, difficultyId)
-    if not difficultyId then
-        local _, _, difficultyID = GetInstanceInfo()
-        difficultyId = difficultyID
+local function awardBossKillBonus(id, difficultyId, raid)
+    if not raid then
+        local raidManager = CLM.MODULES.RaidManager
+        if not raidManager:IsInActiveRaid() then return end
+        raid = raidManager:GetRaid()
+        id = bossKillEncounterWorkaround[id] or id
     end
-    id = bossKillEncounterWorkaround[id] or id
+    local roster = raid:Roster()
+    if not roster or not raid:Configuration():Get("bossKillBonus") then return end
+
+    if isSecret(difficultyId) or type(difficultyId) ~= "number" then
+        difficultyId = select(3, GetInstanceInfo())
+    end
     difficultyId = normalizeDifficultyId(difficultyId)
     LOG:Info("Award Boss Kill Bonus for %s %s", id, difficultyId)
-    if CLM.MODULES.RaidManager:IsInActiveRaid() then
-        local roster = CLM.MODULES.RaidManager:GetRaid():Roster()
-        local config = CLM.MODULES.RaidManager:GetRaid():Configuration()
-        if config:Get("bossKillBonus") then
-            local normalBonus = roster:GetBossKillBonusValue(id, difficultyId, false)
-            local hardModeBonus = roster:GetBossKillBonusValue(id, difficultyId, true)
-            if CLM.EncounterHasHardMode[id] and hardModeBonus ~= normalBonus then
-                local bonusValueString  = string.format("|cff44ee44%d|r/|cffee4444%d|r", normalBonus, hardModeBonus)
-                local dialog = StaticPopup_Show(POPUP, CLM.EncounterIDsMap[id], bonusValueString)
-                if dialog then
-                    dialog.encounterId = id
-                    dialog.bonus = {
-                        normal = normalBonus,
-                        hardMode = hardModeBonus
-                    }
-                end
-            else
-                awardBonusValue(id, normalBonus)
-            end
-        end
+    local normalBonus = roster:GetBossKillBonusValue(id, difficultyId, false)
+    local hardModeBonus = roster:GetBossKillBonusValue(id, difficultyId, true)
+    if CLM.EncounterHasHardMode[id] and hardModeBonus ~= normalBonus then
+        local bonusValueString = string.format("|cff44ee44%d|r/|cffee4444%d|r", normalBonus, hardModeBonus)
+        local dialog = StaticPopup_Show(POPUP, CLM.EncounterIDsMap[id], bonusValueString)
+        if not dialog then return end
+        dialog.encounterId = id
+        dialog.bonus = { normal = normalBonus, hardMode = hardModeBonus }
+    else
+        awardBonusValue(id, normalBonus)
+    end
+    return true
+end
+
+local function handleForeverEncounterEnd(self, id, difficultyId, success)
+    if not isEncounterID(id) or isSecret(success) or success ~= 1 then return end
+    if not self:IsEnabled() or not self:IsBossKillBonusAwardingEnabled() or not usesForeverEncounterEnd() then return end
+    if not IsInRaid() or CLM.MODULES.LedgerManager:IsTimeTraveling() then return end
+    local raidManager = CLM.MODULES.RaidManager
+    if not raidManager:IsInProgressingRaid() or not raidManager:IsRaidOwner() then return end
+
+    local raid = raidManager:GetRaid()
+    local raidUID = raid:UID()
+    if self.foreverAwardRaidUID ~= raidUID then
+        self.foreverAwardRaidUID = raidUID
+        self.foreverAwardedEncounters = {}
+    end
+    if self.foreverAwardedEncounters[id] then return end
+    self.foreverAwardedEncounters[id] = true
+    if not awardBossKillBonus(id, difficultyId, raid) then
+        self.foreverAwardedEncounters[id] = nil
     end
 end
 
--- local function handleEncounterStart(self, addon, event, id, name, difficulty, groupSize)
---     LOG:Debug("[%s %s]: <%s, %s, %s, %s>", addon, event, id, name, difficulty, groupSize)
---     if self:IsEnabled() and self:IsBossKillBonusAwardingEnabled() then
---         self.encounterInProgress = id
---     end
--- end
-
--- local function handleEncounterEnd(self, addon, event, id, name, difficulty, groupSize, success)
---     LOG:Debug("[%s %s]: <%s, %s, %s, %s, %s>", addon, event, id, name, difficulty, groupSize, success)
---     if self:IsEnabled() and self:IsBossKillBonusAwardingEnabled() and self:EncounterInProgress() then
---         if self.encounterInProgress == id then
---             if success == 1 then
---                 awardBossKillBonus(id)
---             end
---             self.encounterInProgress = 0
---         end
---     end
--- end
-
-local function handleBossKill(self, addon, event, id, name)
-    LOG:Debug("[%s %s]: <%s %s>", addon, event, id, name)
-    if self:IsEnabled() and self:IsBossKillBonusAwardingEnabled() then
+local function handleBossKill(self, addon, event, id)
+    if not isEncounterID(id) then return end
+    LOG:Debug("[%s %s]: <%s>", addon, event, id)
+    -- ENCOUNTER_END owns the award in these instances, even when BOSS_KILL also fires.
+    if self:IsEnabled() and self:IsBossKillBonusAwardingEnabled() and not usesForeverEncounterEnd() then
         awardBossKillBonus(id)
     end
 end
@@ -264,6 +291,8 @@ end
 ---@field enabled boolean
 ---@field bossKillBonusAwardingEnabled boolean
 ---@field encounterInProgress number
+---@field foreverAwardRaidUID number|string|nil
+---@field foreverAwardedEncounters table<number, boolean>
 ---@field intervalBonusAwardingEnabled boolean
 ---@field intervalTimer table?
 local AutoAwardManager = {}
@@ -278,6 +307,18 @@ function AutoAwardManager:Initialize()
             registerWorkaroundHandler(self)
         end
     end))
+    if CLM.IsForever() then
+        self.foreverAwardRaidUID = nil
+        self.foreverAwardedEncounters = {}
+        CLM.MODULES.EventManager:RegisterWoWEvent("ENCOUNTER_START", function(_, _, id)
+            if isEncounterID(id) and self.foreverAwardedEncounters[id] and usesForeverEncounterEnd() then
+                self.foreverAwardedEncounters[id] = nil
+            end
+        end)
+        CLM.MODULES.EventManager:RegisterWoWEvent("ENCOUNTER_END", function(_, _, id, _, difficultyId, _, success)
+            handleForeverEncounterEnd(self, id, difficultyId, success)
+        end)
+    end
     -- Handle boss kill when not in encounter
     CLM.MODULES.EventManager:RegisterWoWEvent({"BOSS_KILL"}, (function(...)
         handleBossKill(self, ...)
